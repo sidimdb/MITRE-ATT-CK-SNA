@@ -1,0 +1,10 @@
+Topluluk,Boyut,Tip dağılımı,Temsilciler
+0,449,"Zararlı Yazılım=356, Araç=8, Teknik=76, APT Grubu=9",Ingress Tool Transfer; System Information Discovery; Web Protocols
+5,370,"Zararlı Yazılım=83, Araç=51, Teknik=163, APT Grubu=73",PowerShell; Windows Management Instrumentation; Disable or Modify Tools
+1,206,"Zararlı Yazılım=74, Araç=12, Teknik=73, APT Grubu=47",Malicious File; Scheduled Task; Spearphishing Attachment
+7,185,"Zararlı Yazılım=22, Araç=9, Teknik=128, APT Grubu=26",Kimsuky; APT28; APT29
+2,151,"Zararlı Yazılım=61, Araç=6, Teknik=81, APT Grubu=3",Asymmetric Cryptography; TeamTNT; Unix Shell
+6,86,"Zararlı Yazılım=39, Araç=1, Teknik=37, APT Grubu=9",Match Legitimate Resource Name or Location; DLL; Mustang Panda
+3,85,"Zararlı Yazılım=54, Araç=6, Teknik=19, APT Grubu=6",Screen Capture; Obfuscated Files or Information; Keylogging
+8,58,"Zararlı Yazılım=36, Araç=2, Teknik=19, APT Grubu=1",Modify Registry; Masquerade Task or Service; APT38
+4,2,"Zararlı Yazılım=1, Teknik=1",Extra Window Memory Injection; Power Loader

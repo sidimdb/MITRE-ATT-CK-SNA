@@ -1,0 +1,6 @@
+MITRE ID,Ad,Tip,Değer
+T1105,Ingress Tool Transfer,Teknik,0.30547
+T1082,System Information Discovery,Teknik,0.2577
+T1071.001,Web Protocols,Teknik,0.25016
+T1059.003,Windows Command Shell,Teknik,0.2313
+T1083,File and Directory Discovery,Teknik,0.22376

@@ -1,0 +1,80 @@
+{
+  "basic": {
+    "Dugum sayisi (|V|)": 1592.0,
+    "Kenar sayisi (|E|, yonlu)": 16902.0,
+    "Kenar sayisi (yonsuz)": 16902.0,
+    "Yogunluk (yonlu)": 0.006673057304119592,
+    "Yogunluk (yonsuz)": 0.013346114608239184,
+    "Ortalama derece (yonsuz)": 21.233668341708544,
+    "Ortalama in-degree": 10.616834170854272,
+    "Ortalama out-degree": 10.616834170854272,
+    "Ortalama kumeleme katsayisi": 0.05287309992439467,
+    "Baglanti bilesen sayisi (yonsuz)": 1.0,
+    "En buyuk bilesen dugum sayisi": 1592.0,
+    "En buyuk bilesen orani": 1.0,
+    "Cap (en buyuk bilesen)": 7.0,
+    "Ortalama en kisa yol (en buyuk bilesen)": 2.7884985897431847
+  },
+  "n_communities": 9,
+  "modularity": 0.24670062515646135,
+  "largest_communities": [
+    [
+      0,
+      449
+    ],
+    [
+      5,
+      370
+    ],
+    [
+      1,
+      206
+    ],
+    [
+      7,
+      185
+    ],
+    [
+      2,
+      151
+    ],
+    [
+      6,
+      86
+    ],
+    [
+      3,
+      85
+    ],
+    [
+      8,
+      58
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "robustness_at_steps": {
+    "50": {
+      "degree": 0.9535175879396985,
+      "betweenness": 0.9434673366834171,
+      "random": 0.9673366834170855
+    },
+    "100": {
+      "degree": 0.8913316582914573,
+      "betweenness": 0.8756281407035176,
+      "random": 0.9340452261306532
+    },
+    "200": {
+      "degree": 0.7481155778894473,
+      "betweenness": 0.7437185929648241,
+      "random": 0.8687185929648241
+    },
+    "300": {
+      "degree": 0.6092964824120602,
+      "betweenness": 0.6055276381909548,
+      "random": 0.803391959798995
+    }
+  }
+}

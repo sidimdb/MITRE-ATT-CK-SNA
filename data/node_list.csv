@@ -1,0 +1,1593 @@
+node_id,name,type,mitre_id
+malware--007b44b6-e4c5-480b-b5b9-56f2081b1b7b,HDoor,malware,S0061
+malware--00806466-754d-44ea-ad6f-0caf59cb8556,TrickBot,malware,S0266
+malware--00936d7a-451d-4a9c-88fc-05b141aa2d3f,cd00r,malware,S1204
+malware--00c3bfcb-99bd-4767-8c03-b08f585f5c8a,PowerDuke,malware,S0139
+malware--00e7d565-9883-4ee5-b642-8fd17fd6a3f5,EKANS,malware,S0605
+malware--01dbc71d-0ee8-420d-abb4-3dfb6a4bf725,BLINDINGCAN,malware,S0520
+malware--023254de-caaf-4a05-b2c7-e4e2f283f7a5,Ninja,malware,S1100
+malware--02739f57-7585-4319-acd3-794ae8ff3a70,Pikabot,malware,S1145
+malware--039814a0-88de-46c5-a4fb-b293db21880a,Wiarp,malware,S0206
+malware--03acae53-9b98-46f6-b204-16b930839055,RCSession,malware,S0662
+malware--03ea629c-517a-41e3-94f8-c7e5368cf8f4,Spark,malware,S0543
+malware--03eb4a05-6a02-43f6-afb7-3c7835501828,QuietSieve,malware,S0686
+malware--04227b24-7817-4de1-9050-b7b1b57f5866,SynAck,malware,S0242
+malware--04378e79-4387-468a-a8f7-f974b8254e44,Bumblebee,malware,S1039
+malware--0450ed20-e9a7-4799-b601-2f2710300796,BRICKSTORM,malware,S9015
+malware--049ff071-0b3c-4712-95d2-d21c6aa54501,MURKYTOP,malware,S0233
+malware--04cecafd-cb5f-4daf-aa1f-73899116c4a2,AcidRain,malware,S1125
+malware--04fc1842-f9e4-47cf-8cb8-5c61becad142,GRIFFON,malware,S0417
+malware--051eaca1-958f-4091-9e5f-a9acd8f820b5,Exaramel for Windows,malware,S0343
+malware--05318127-5962-444b-b900-a9dcfe0ff6e9,Amadey,malware,S1025
+malware--05489800-6c6f-4922-a0de-d573b333e612,JumbledPath,malware,S1206
+malware--065196de-d7e8-4888-acfb-b2134022ba1b,RDFSNIFFER,malware,S0416
+malware--0659f55c-3b68-4e5d-8071-12ded6684731,NICECURL,malware,S1192
+malware--069af411-9b24-4e85-b26c-623d035bbe84,Proxysvc,malware,S0238
+malware--06d735e7-1db1-4dbe-ab4b-acbe419f902b,Orz,malware,S0229
+malware--0715560d-4299-4e84-9e20-6e80ab57e4f2,Torisma,malware,S0678
+malware--071d5d65-83ec-4a55-acfa-be7d5f28ba9a,NOKKI,malware,S0353
+malware--0817aaf2-afea-4c32-9285-4dcd1df5bf14,yty,malware,S0248
+malware--083bb47b-02c8-4423-81a2-f9ef58572974,Backdoor.Oldrea,malware,S0093
+malware--0852567d-7958-4f4b-8947-4f840ec8d57d,DOGCALL,malware,S0213
+malware--088f1d6e-0783-47c6-9923-9c79b2af43d4,Stuxnet,malware,S0603
+malware--089aa00a-99ac-46b4-9cf8-4224d463566d,IronWind,malware,S9029
+malware--08d20cd2-f084-45ee-8558-fa6ef5a18519,Downdelph,malware,S0134
+malware--08e844a8-371f-4fe3-9d1f-e056e64a7fde,RotaJakiro,malware,S1078
+malware--0945a1a5-a79a-47c8-9079-10c16cdfcb5d,AvosLocker,malware,S1053
+malware--0998045d-f96e-4284-95ce-3c8219707486,SEASHARPEE,malware,S0185
+malware--099ecff2-41b8-436d-843c-038a9aa9aa69,Get2,malware,S0460
+malware--09b2cd76-c674-47cc-9f57-d2f2ad150a46,POWRUNER,malware,S0184
+malware--09fcc02f-f9d4-43fa-8609-5e5e186b7103,KOPILUWAK,malware,S1075
+malware--0a607c53-df52-45da-a75d-0e53df4dad5f,RobbinHood,malware,S0400
+malware--0a615414-1dad-4131-802d-38f5d72ef852,MEDUSA,malware,S1220
+malware--0a6ec267-83a9-41a5-98c7-57c3ff81e11f,VersaMem,malware,S1154
+malware--0a9c51e0-825d-4b9b-969d-ce86ed8ce3c3,Power Loader,malware,S0177
+malware--0b32ec39-ba61-4864-9ebe-b4b0b73caf9a,TDTESS,malware,S0164
+malware--0b639373-5f03-430e-b8f9-2fe8c8faad8e,Chinoxy,malware,S1041
+malware--0ba9281c-93fa-4b29-8e9e-7ef918c7b13a,SharpStage,malware,S0546
+malware--0bf64997-7ce1-43e5-b01a-bcd2bf5dc87f,PAKLOG,malware,S1233
+malware--0c242cc5-58d3-4fe3-a866-b00a4b6fb817,COATHANGER,malware,S1105
+malware--0c52f5bc-557d-4083-bd27-66d7cdb794bb,Sardonic,malware,S1085
+malware--0c824410-58ff-49b2-9cf2-1c96b182bdf0,Smoke Loader,malware,S0226
+malware--0ced8926-914e-4c78-bc93-356fb90dbd1f,HALFBAKED,malware,S0151
+malware--0d1f9f5b-11ea-42c3-b5f4-63cce0122541,WindTail,malware,S0466
+malware--0db09158-6e48-4e7c-8ce7-2b10b9c0c039,Misdat,malware,S0083
+malware--0e17b066-50dd-4c2f-83bf-205c5eb2bb34,reGeorg,malware,S1187
+malware--0e18b800-906c-4e44-a143-b11c72b3448b,FLIPSIDE,malware,S0173
+malware--0efefea5-78da-4022-92bc-d726139e8883,Linux Rabbit,malware,S0362
+malware--0f1ad2ef-41d4-4b7a-9304-ddae68ea3005,adbupd,malware,S0202
+malware--0f862b01-99da-47cc-9bdb-db4a86a95bb1,Emissary,malware,S0082
+malware--11194d8b-fdce-45d2-8047-df15bb8f16bd,Exaramel for Linux,malware,S0401
+malware--11e36d5b-6a92-4bf9-8eb7-85eb24f59e22,KEYMARBLE,malware,S0271
+malware--123bd7b3-675c-4b1a-8482-c55782b20e2b,BUBBLEWRAP,malware,S0043
+malware--12a7450d-b03e-4990-a5b8-b405ab9c803b,HAWKBALL,malware,S0391
+malware--12fdf05a-4bd1-4f45-9cde-d3af35f82db1,TAMECAT,malware,S1193
+malware--13183cdf-280b-46be-913a-5c6df47831e7,PS1,malware,S0613
+malware--148f947c-aabd-4ba8-b6a3-22b296855119,HeartCrypt,malware,S9018
+malware--1492d0f8-7e14-4af3-9239-bc3fe10d3407,Ursnif,malware,S0386
+malware--15c7bcdb-23e1-4ce3-81a7-b109b4d2a4f1,CASTLETAP,malware,S1224
+malware--16040b1c-ed28-4850-9d8f-bb8b81c42092,ThreatNeedle,malware,S0665
+malware--16662bee-9d15-4564-a128-1fce214866e9,RansomHub,malware,S1212
+malware--166c0eca-02fd-424a-92c0-6b5106994d31,ZLib,malware,S0086
+malware--17b40f60-729f-4fe8-8aea-cc9ee44a95d5,RedLeaves,malware,S0153
+malware--17dec760-9c8f-4f1b-9b4b-0ac47a453234,Miner-C,malware,S0133
+malware--17e919aa-4a49-445c-b103-dbb8df9e7351,POWERSOURCE,malware,S0145
+malware--18f5f8c6-bba5-4aba-93e7-3539fe565883,Tsundere Botnet,malware,S9034
+malware--19256855-65e9-48f2-8b74-9f3d0a994428,LITTLELAMB.WOOLTEA,malware,S1121
+malware--196f1f32-e0c2-4d46-99cd-234d4b6befe1,Felismus,malware,S0171
+malware--198db886-47af-4f4c-bff5-11b891f85946,Zeus Panda,malware,S0330
+malware--199463de-d9be-46d6-bb41-07234c1dd5a6,GeminiDuke,malware,S0049
+malware--1996aed9-6234-4c1d-a145-e8a4913679dd,Havoc,malware,S1229
+malware--1b9f0800-035e-4ed1-9648-b18294cc5bc8,CARROTBAT,malware,S0462
+malware--1cc934e4-b01d-4543-a011-b988dfc1a458,Matryoshka,malware,S0167
+malware--1cdbbcab-903a-414d-8eb0-439a97343737,FrameworkPOS,malware,S0503
+malware--1d1fce2f-0db5-402b-9843-4278a0694637,GravityRAT,malware,S0237
+malware--1d808f62-cf63-4063-9727-ff6132514c22,WEBC2,malware,S0109
+malware--1da748a5-875d-4212-9222-b4c23ab861be,Prestige,malware,S1058
+malware--1dac60f2-7d53-4a3e-95d1-cb2e875d5491,InvisibleFerret,malware,S1245
+malware--1f6e3702-7ca1-4582-b2e7-4591297d05a8,Bankshot,malware,S0239
+malware--1fefb062-feda-484a-8f10-0cebf65e20e3,SharpDisco,malware,S1089
+malware--20945359-3b39-4542-85ef-08ecb4e1c174,StrongPity,malware,S0491
+malware--211cfe9f-2676-4e1c-a5f5-2c8091da2a68,HAPPYWORK,malware,S0214
+malware--21583311-6321-4891-8a37-3eb4e57b0fb1,xCaon,malware,S0653
+malware--21c0b55b-5ff3-4654-a05e-e3fc1ee1ce1b,PLAINTEE,malware,S0254
+malware--222ba512-32d9-49ac-aefd-50ce981ce2ce,Pony,malware,S0453
+malware--22addc7b-b39f-483d-979a-1b35147da5de,WinMM,malware,S0059
+malware--22b17791-45bf-45c0-9322-ff1a0af5cf2b,Nebulae,malware,S0630
+malware--234e7770-99b0-4f65-b983-d3230f76a60b,Janicab,malware,S0163
+malware--24b4ce59-eaac-4c8b-8634-9b093b7ccd92,AuditCred,malware,S0347
+malware--251f1715-fc97-4487-b939-5c8823ef7a39,ROAMINGHOUSE,malware,S9026
+malware--251fbae2-78f6-4de7-84f6-194c727a64ad,Lurid,malware,S0010
+malware--2683fde8-1dc4-415c-94bd-9bb95cc5b7ff,TONESHELL,malware,S1239
+malware--2692bdd0-da52-44ff-88a3-9db28b948ea2,UPSTYLE,malware,S1164
+malware--26fed817-e7bf-41f9-829a-9075ffac45c2,Kasidet,malware,S0088
+malware--273e2b53-64ec-48be-9ad9-8f3dc0e53718,Hannotog,malware,S1211
+malware--288fa242-e894-4c7e-ac86-856deedf5cea,OceanSalt,malware,S0346
+malware--28ad4983-151e-4e30-9792-768470e92b3e,Playcrypt,malware,S1162
+malware--28b97733-ef07-4414-aaa5-df50b2d30cc5,Brave Prince,malware,S0252
+malware--28d93902-30e7-4436-8885-6d312c51c9a3,Medusa Ransomware,malware,S1244
+malware--29231689-5837-4a7a-aafc-1b65b3f50cc7,RainyDay,malware,S0629
+malware--292eb0c5-b8e8-4af6-9e8f-0fda6b4528d3,Ecipekac,malware,S0624
+malware--295721d2-ee20-4fa3-ade3-37f4146b4570,AppleSeed,malware,S0622
+malware--29a0bb87-1162-4c83-9834-2a98a876051b,BUSHWALK,malware,S1118
+malware--2a59a237-1530-4d55-91f9-2aebf961cc37,macOS.OSAMiner,malware,S1048
+malware--2a6f4c7b-e690-4cc7-ab6b-1f821fb6b80b,LOWBALL,malware,S0042
+malware--2a70812b-f1ef-44db-8578-a496a227aef2,NETWIRE,malware,S0198
+malware--2a7c1bb7-cd12-456e-810d-ab3bf8457bab,TinyTurla,malware,S0668
+malware--2ac41e8b-4865-4ced-839d-78e7852c47f3,PyDCrypt,malware,S1032
+malware--2ade64da-5114-42e4-9d56-335379cca561,J-magic,malware,S1203
+malware--2c9d23e7-bfd6-4e23-a512-aee3bc1474f4,PowerExchange,malware,S1173
+malware--2ceddaf9-b16a-4f8b-b252-bcccccd3d79f,BOOKWORM,malware,S1226
+malware--2cf7dec3-66fc-423f-b2c7-58f1de243b4e,HyperStack,malware,S0537
+malware--2cfe8a26-5be7-4a09-8915-ea3d9e787513,iKitten,malware,S0278
+malware--2daa14d6-cbf3-4308-bb8e-213c324a08e4,HAMMERTOSS,malware,S0037
+malware--2dd34b01-6110-4aac-835d-b5e7b936b0be,OLDBAIT,malware,S0138
+malware--2eaa5319-5e1e-4dd7-bbc4-566fced3964a,Bad Rabbit,malware,S0606
+malware--2eb9b131-d333-4a48-9eb4-d8dec46c19ee,CosmicDuke,malware,S0050
+malware--2f1a9fd0-3b7c-4d77-a358-78db13adbe78,EvilGrab,malware,S0152
+malware--2f8229dc-da94-41c6-89ba-b5b6c32f6b7d,EnvyScout,malware,S0634
+malware--2f851d4a-18cc-4d7f-9408-b10ef02ee936,MirrorStealer,malware,S9022
+malware--2fb26586-2b53-4b9a-ad4f-2b3bcb9a2421,SslMM,malware,S0058
+malware--301e7370-c3d3-4f3e-893f-8a79345c2eb5,STATICPLUGIN,malware,S1238
+malware--3058b264-fe6b-46be-8948-2d1fadaf8adf,IMAPLoader,malware,S1152
+malware--308b3d68-a084-4dfb-885a-3125e1a9c1e8,GreyEnergy,malware,S0342
+malware--3128c86d-bd0d-445c-850f-96abf68fbfc3,Gomir,malware,S1198
+malware--3161d76a-e2b2-4b97-9906-24909b735386,Aria-body,malware,S0456
+malware--32066e94-3112-48ca-b9eb-ba2b59d2f023,Emotet,malware,S0367
+malware--3240cbe4-c550-443b-aa76-cc2a7058b870,SNUGRIDE,malware,S0159
+malware--3249e92a-870b-426d-8790-ba311c1abfb4,Olympic Destroyer,malware,S0365
+malware--325fa466-4a2a-45a0-acc6-f6bed9b45ebe,BOLDMOVE,malware,S1184
+malware--326af1cd-78e7-45b7-a326-125d2f7ef8f2,Crimson,malware,S0115
+malware--327b3a25-9e60-4431-b3b6-93b9c64eacbc,Tomiris,malware,S0671
+malware--32f49626-87f4-4d6c-8f59-a0dca953fe26,TEARDROP,malware,S0560
+malware--33139388-de0c-49ff-862a-041c315b142d,DUSTTRAP,malware,S1159
+malware--34057cb6-0a56-48a3-92e5-3af1357808da,DynoWiper,malware,S9038
+malware--350f12cf-fd3b-4dad-b323-14b943090df4,Turian,malware,S0647
+malware--351b63d3-7b2c-4ede-b3fe-ff291527b397,THINCRUST,malware,S1223
+malware--3553b49d-d4ae-4fb6-ab17-0adbc520c888,BADHATCH,malware,S1081
+malware--35cd1d01-1ede-44d2-b073-a264d727bc04,Machete,malware,S0409
+malware--35ee9bf3-264b-4411-8a8f-b58cec8f35e4,PowerLess,malware,S1012
+malware--36801ffb-5c85-4c50-9121-6122e389366d,Action RAT,malware,S1028
+malware--36ede314-7db4-4d09-b53d-81bbfbe5f6f8,Avenger,malware,S0473
+malware--37487ff6-de2a-4c14-9e8b-ba3b97f78aaf,DUSTPAN,malware,S1158
+malware--37cc7eb6-12e3-467b-82e8-f20f2cc73c69,Prikormka,malware,S0113
+malware--3824852d-1957-4712-9da0-38143723c060,PUBLOAD,malware,S1228
+malware--39643fb9-00c1-4a45-85e5-801a3f2665d1,SystemBC,malware,S9001
+malware--396c18b9-26fb-4435-8589-fb856502e4c4,Gootloader,malware,S1138
+malware--3a0f6128-0a01-421d-8eca-e57d8671b1f1,PingPull,malware,S1031
+malware--3a4197ae-ec63-4162-907b-9a073d1157e4,WellMess,malware,S0514
+malware--3aa169f8-bbf6-44bb-b57d-7f6ada5c2128,Dacls,malware,S0497
+malware--3ae6097d-d700-46c6-8b21-42fc0bcb48fa,DropBook,malware,S0547
+malware--3bc7e862-5610-4c02-9c48-15b2e2dc1ddb,Woody RAT,malware,S1065
+malware--3be1fb7a-0f7e-415e-8e3a-74a80d596e68,Mafalda,malware,S1060
+malware--3c02fb1f-cbdb-48f5-abaf-8c81d6e0c322,KARAE,malware,S0215
+malware--3c18ad16-9eaf-4649-984e-68551bff0d47,Squirrelwaffle,malware,S1030
+malware--3cab1b76-2f40-4cd0-8d2c-7ed16eeb909c,ELMER,malware,S0064
+malware--3d1f234e-6c60-43c1-b1f1-6bbc9e5b8e44,CANONSTAGER,malware,S1237
+malware--3d57dcc4-be99-4613-9482-d5218f5ec13e,PolyglotDuke,malware,S0518
+malware--3d7048f1-012e-468c-a18b-1bf98037d62c,HexEval Loader,malware,S1249
+malware--3d8e547d-9456-4f32-a895-dc86134e282f,Umbreon,malware,S0221
+malware--3e4e2c79-2b27-4245-a5c1-5586a3cbd8f5,AuTo Stealer,malware,S1029
+malware--3fc44c12-b16e-4de1-8869-cf0eb4446070,ShrinkLocker,malware,S1178
+malware--40a1b8ec-7295-416c-a6b1-68181d86f120,Hildegard,malware,S0601
+malware--40d3e230-ed32-469f-ba89-be70cc08ab39,Agent.btz,malware,S0092
+malware--414dc555-c79e-4b24-a2da-9b607f7eaf16,SLOWDRIFT,malware,S0218
+malware--4189a679-72ed-4a89-a57c-7f689712ecf8,SHUTTERSPEED,malware,S0217
+malware--425771c5-48b4-4ecd-9f95-74ed3fc9da59,SombRAT,malware,S0615
+malware--42bf4ce8-415f-40e3-98b3-e3811875b406,ODAgent,malware,S1170
+malware--42fdf9db-6005-4bb3-96f6-496b94ce519d,BlackByte 2.0 Ransomware,malware,S1181
+malware--43155329-3edf-47a6-9a14-7dac899b01e4,FlawedGrace,malware,S0383
+malware--43213480-78f7-4fb3-976f-d48f5f6a4c2a,FLASHFLOOD,malware,S0036
+malware--432555de-63bf-4f2a-a3fa-f720a4561078,FlawedAmmyy,malware,S0381
+malware--4327aff5-f194-440c-b499-4d9730cc1eab,Snip3,malware,S1086
+malware--434ba392-ebdc-488b-b1ef-518deea65774,FYAnti,malware,S0628
+malware--44c75271-0e4d-496f-ae0a-a6d883a42a65,Rifdoor,malware,S0433
+malware--44e2a842-415b-47f4-8549-83fbdb8a5674,SUGARUSH,malware,S1049
+malware--452da2d9-706c-4185-ad6f-f5edaf4b9f48,LoFiSe,malware,S1101
+malware--454fe82d-6fd2-4ac6-91ab-28a33fe01369,HOPLIGHT,malware,S0376
+malware--457a5e8d-d964-4130-bde3-c07bb41a093e,Cuckoo Stealer,malware,S1153
+malware--45c759ac-b490-48bb-80d4-c8eee3431027,GuLoader,malware,S0561
+malware--463f68f1-5cde-4dc2-a831-68b73488f8f4,MobileOrder,malware,S0079
+malware--46cbafbc-8907-42d3-9002-5327c26f8927,WastedLocker,malware,S0612
+malware--47124daf-44be-4530-9c63-038bc64318dd,RegDuke,malware,S0511
+malware--471d0e9f-2c8a-4e4b-8f3b-f85d2407806e,ProLock,malware,S0654
+malware--47ab6350-054f-4754-ba4d-e52a4e8751e2,Moneybird,malware,S1137
+malware--47afe41c-4c08-485e-b062-c3bd209a1cce,InvisiMole,malware,S0260
+malware--47e4b55a-7803-4bf5-822c-906a1ecbdd6e,CLAIMLOADER,malware,S1236
+malware--4800d0f9-00aa-47cd-a4d2-92198585b8fd,P.A.S. Webshell,malware,S0598
+malware--4816d361-f82b-4a18-aa05-b215e7cf9200,QUIETEXIT,malware,S1084
+malware--48523614-309e-43bf-a2b8-705c2b45d7b2,Naid,malware,S0205
+malware--48d96fa0-d027-45aa-a8c3-5d09f65d596d,Apostle,malware,S1133
+malware--495b6cdb-7b5a-4fbc-8d33-e7ef68806d08,Volgmer,malware,S0180
+malware--49abab73-3c5c-476e-afd5-69b5c732d845,WINERACK,malware,S0219
+malware--49fee0b0-390e-4bde-97f8-97ed46bd19b7,WhisperGate,malware,S0689
+malware--4a98e44a-bd52-461e-af1e-a4457de87a36,FruitFly,malware,S0277
+malware--4ab44516-ad75-4e43-a280-705dc0420e2f,ZeroT,malware,S0230
+malware--4b072c90-bc7a-432b-940e-016fc1c01761,Keydnap,malware,S0276
+malware--4b1b3a36-bbd6-462c-9c03-7fd4fb5e0dfa,AcidPour,malware,S1167
+malware--4b346d12-7f91-48d2-8f06-b26ffa0d825b,RDAT,malware,S0495
+malware--4b62ab58-c23b-4704-9c15-edd568cd59f8,Hacking Team UEFI Rootkit,malware,S0047
+malware--4b68b5ea-2e1b-4225-845b-8632f702b9a0,Skidmap,malware,S0468
+malware--4b6ec280-7bbb-48ff-ae59-b189520ebe83,Okrum,malware,S0439
+malware--4b72b6a7-72be-45d9-af02-fdcf0fc6d358,TRANSLATEXT,malware,S1201
+malware--4c59cce8-cb48-4141-b9f1-f646edfaadb0,Regin,malware,S0019
+malware--4c6d62c2-89f5-4159-8fab-0190b1f9d328,Bonadan,malware,S0486
+malware--4c8ad4ed-3bbb-4088-bf14-f4caf2bf62a0,Line Dancer,malware,S1186
+malware--4d56e6e9-1a6d-46e3-896c-dfdf3cc96e62,SamSam,malware,S0370
+malware--4d7bf2ac-f953-4907-b114-be44dc174d67,Neoichor,malware,S0691
+malware--4dea7d8e-af94-4bfb-afe4-7ff54f59308b,Conti,malware,S0575
+malware--4e164a21-3fbe-4aaa-be69-2513fdba90f7,SameCoin,malware,S9030
+malware--4e385fa6-ebe0-43fc-9ccf-5b51b5dc4d79,Raspberry Robin,malware,S1130
+malware--4e6464d2-69df-4e56-8d4c-1973f84d7b80,Mispadu,malware,S1122
+malware--4e6b9625-bbda-4d96-a652-b3bb45453f26,RemoteCMD,malware,S0166
+malware--4e762e29-3c56-4a2b-b205-c5890c0856ed,Megazord,malware,S1191
+malware--4e9bdf9a-4957-47f6-87b3-c76898d3f623,Diavol,malware,S0659
+malware--4ea492ee-36f8-4017-938f-d01ce951ef94,REPTILE,malware,S1219
+malware--4efc3e00-72f2-466a-ab7c-8a7dc6603b19,Raindrop,malware,S0565
+malware--4f1c389e-a80e-4a3e-9b0e-9be8c91df64f,Doki,malware,S0600
+malware--4f6aa78c-c3d4-4883-9840-96ca2f5d6d47,TEXTMATE,malware,S0146
+malware--4fbd565b-bf55-4ac7-80b4-b183a7b64b9c,Siloscape,malware,S0623
+malware--50be4e81-db74-41a2-a9aa-423314082bea,RustyWater,malware,S9037
+malware--50c44c34-3abb-48ae-9433-a2337de5b0bc,BlackCat,malware,S1068
+malware--50d6688b-0985-4f3d-8cbe-0c796b30703b,Fysbis,malware,S0410
+malware--5147ef15-1cae-4707-8ea1-bee8d98b7f1d,IcedID,malware,S0483
+malware--5189f018-fea2-45d7-b0ed-23f9ee0a46f3,VERMIN,malware,S0257
+malware--518bb5f1-91f4-4ff2-b09d-5a94e1ebe95f,UBoatRAT,malware,S0333
+malware--51f78dfc-52f9-424e-8753-bb4246188313,Nightdoor,malware,S1147
+malware--52b52f72-88e6-4847-88d6-da3b9e4a4f71,HTTPTroy,malware,S9007
+malware--532c6004-b1e8-415b-9516-f7c14ba783b1,MarkiRAT,malware,S0652
+malware--53486bc7-7748-4716-8190-e4f1fde04c53,PowerShower,malware,S0441
+malware--536be338-e2ef-4a6b-afb6-8d5568b91eb2,Kazuar,malware,S0265
+malware--53a42597-1974-4b8e-84fd-3675e8992053,NavRAT,malware,S0247
+malware--53ab35c2-d00e-491a-8753-41d35ae7e547,DarkComet,malware,S0334
+malware--53cf6cc4-65aa-445a-bcf8-c3d296f8a7a2,NETEAGLE,malware,S0034
+malware--53d47b09-09c2-4015-8d37-6633ecd53f79,POORAIM,malware,S0216
+malware--54089fba-8662-4f37-9a44-6ad25a5f630a,HUI Loader,malware,S1097
+malware--542e3384-341a-455b-bb48-4917b25e3b00,CHIMNEYSWEEP,malware,S1149
+malware--54895630-efd2-4608-9c24-319de972a9eb,Ragnar Locker,malware,S0481
+malware--54a01db0-9fab-4d5f-8209-53cef8425f4a,FatDuke,malware,S0512
+malware--54a73038-1937-4d71-a253-316e76d5413c,Lucifer,malware,S0532
+malware--54cc1d4f-5c53-4f0e-9ef5-11b4998e82e4,BlackEnergy,malware,S0089
+malware--54e8672d-5338-4ad1-954a-a7c986bee530,zwShell,malware,S0350
+malware--552462b9-ae79-49dd-855c-5973014e157f,Zeroaccess,malware,S0027
+malware--554e010d-726b-439d-9a1a-f60fff0cc109,GLASSTOKEN,malware,S1117
+malware--5633ffd3-81ef-4f98-8f93-4896b03998f0,DCSrv,malware,S1033
+malware--56aa3c82-ed40-4b5a-84bf-7231356d9e96,DRATzarus,malware,S0694
+malware--56d10a7f-bb42-4267-9b4c-63abb9c06010,BOOSTWRITE,malware,S0415
+malware--56e6b6c2-e573-4969-8bab-783205cebbbf,Rising Sun,malware,S0448
+malware--56f46b17-8cfa-46c0-b501-dd52fef394e2,ASPXSpy,malware,S0073
+malware--5719af9d-6b16-46f9-9b28-fb019541ddbb,NotPetya,malware,S0368
+malware--5763217a-05b6-4edd-9bca-057e47b5e403,ShimRat,malware,S0444
+malware--579607c2-d046-40df-99ab-beb479c37a2a,Chrommme,malware,S0667
+malware--57d83eac-a2ea-42b0-a7b2-c80c55157790,BADFLICK,malware,S0642
+malware--5864e59f-eb4c-43ad-83b2-b5e4fae056c9,ObliqueRAT,malware,S0644
+malware--58adaaa8-f1e8-4606-9a08-422e568461eb,SHOTPUT,malware,S0063
+malware--58c5a3a1-928f-4094-9e98-a5a4e56dd5f3,Avaddon,malware,S0640
+malware--58eddbaf-7416-419a-ad7b-e65b9d4c3b55,Conficker,malware,S0608
+malware--5911d2ca-64f6-49b3-b94f-29b5d185085c,SocGholish,malware,S1124
+malware--592260fb-dd5c-4a30-8d99-106a0485be0d,Flagpro,malware,S0696
+malware--5967cc93-57c9-404a-8ffd-097edfa7bdfc,Hi-Zor,malware,S0087
+malware--599cd7b5-37b5-4cdd-8174-2811531ce9d0,SpicyOmelette,malware,S0646
+malware--59a97b15-8189-4d51-9404-e1ce8ea4a069,XAgentOSX,malware,S0161
+malware--59c8a28c-200c-4565-9af1-cbdb24870ba0,Green Lambert,malware,S0690
+malware--5a3a31fe-5a8f-48e1-bff0-a753e5b1be70,China Chopper,malware,S0020
+malware--5a6fa62e-4ddf-4ae3-974a-f17f24058350,SnappyTCP,malware,S1163
+malware--5a84dc36-df0d-4053-9b7c-f0c388a57283,CALENDAR,malware,S0025
+malware--5af7a825-2d9f-400d-931a-e00eb9e27f48,LockerGoga,malware,S0372
+malware--5b5d1e6c-e7de-4b46-ab8f-8556e8745927,LightSpy,malware,S1185
+malware--5bcd5511-6756-4824-a692-e8bb109364af,Chaos,malware,S0220
+malware--5be33fef-39c0-4532-84ee-bea31e1b5324,ISMInjector,malware,S0189
+malware--5c6ed2dc-37f4-40ea-b2e1-4c76140a388c,PUNCHBUGGY,malware,S0196
+malware--5c747acd-47f0-4c5a-b9e5-213541fc01e0,GoldMax,malware,S0588
+malware--5d11d418-95dd-4377-b782-23160dfa17b4,HELLOKITTY,malware,S0617
+malware--5d342981-5194-41e7-b33f-8e91998d7d88,CostaBricks,malware,S0614
+malware--5d3fa1db-5041-4560-b87b-8f61cc225c52,Cheerscrypt,malware,S1096
+malware--5dc9e8ec-9917-4de7-b8ab-16007899dd80,LIGHTWIRE,malware,S1119
+malware--5dd649c0-bca4-488b-bd85-b180474ec62e,KeyBoy,malware,S0387
+malware--5e595477-2e78-4ce7-ae42-e0b059b17808,POSHSPY,malware,S0150
+malware--5e7ef1dc-7fb6-4913-ac75-e06113b59e0c,MiniDuke,malware,S0051
+malware--5e814485-012d-423d-b769-026bfed0f451,HyperBro,malware,S0398
+malware--5f1d4579-4e8f-48e7-860e-2da773ae432e,Anchor,malware,S0504
+malware--5f8c69a5-7acd-4a36-a929-de558d9c8223,Line Runner,malware,S1188
+malware--5f9f7648-04ba-4a9f-bb4c-2a13e74572bd,Pteranodon,malware,S0147
+malware--5faaf81a-aa5b-4a4b-bae5-522439e068f8,DarkTortilla,malware,S1066
+malware--6055aee2-d1c6-4877-94e9-a3bde9936470,BeaverTail,malware,S1246
+malware--60a9c2f0-b7a5-4e8e-959c-e1a3ff314a5f,ROKRAT,malware,S0240
+malware--60c18d06-7b91-4742-bae3-647845cd9d81,CORESHELL,malware,S0137
+malware--60d50676-459a-47dd-92e9-a827a9fe9c58,RunningRAT,malware,S0253
+malware--6108f800-10b8-4090-944e-be579f01263d,VPNFilter,malware,S1010
+malware--6114c345-4c09-42ce-8d37-aef16360a7f3,SplatDropper,malware,S1232
+malware--61c7a91a-0b83-461d-ad32-75d96eed4a09,Babuk,malware,S0638
+malware--6207dd22-bf18-4c96-aada-c573a9bbf5ec,Exbyte,malware,S1179
+malware--63686509-069b-4143-99ea-4e59cad6cb2a,DarkWatchman,malware,S0673
+malware--63c2a130-8a5b-452f-ad96-07cf0af12ffe,Dyre,malware,S0024
+malware--63c4511b-2d6e-4bb2-b582-e2e99a8a467d,BlackMould,malware,S0564
+malware--64122557-5940-4271-9123-25bfc0c693db,Javali,malware,S0528
+malware--647215dd-29a6-4528-b354-ca8b5e08fca1,PACEMAKER,malware,S1109
+malware--6490afef-d88e-4e2b-b9d9-a472508ca59d,LunarLoader,malware,S1143
+malware--64d76fa5-cf8f-469c-b78c-1a4f7c5bad80,BBSRAT,malware,S0127
+malware--64fa0de0-6240-41f4-8638-f4ca7ed528fd,PlugX,malware,S0013
+malware--65341f30-bec6-4b1d-8abf-1a5620446c29,Reaver,malware,S0172
+malware--65ffc206-d7c1-45b3-b543-f6b726e7840d,Bisonal,malware,S0268
+malware--663d7dee-5a47-459e-a5ef-e850a94a8ee5,MultiLayer Wiper,malware,S1135
+malware--66637cd6-ae68-4bcd-af82-32f70a854175,NOOPLDR,malware,S9025
+malware--66b1dcde-17a0-4c7b-95fa-b08d430c2131,S-Type,malware,S0085
+malware--674c514f-e485-47a8-9d49-1aaa70de155b,Lumma Stealer,malware,S1213
+malware--67e6d66b-1b82-4699-b47a-e2efb6268d14,SeaDuke,malware,S0053
+malware--67fc172a-36fa-4a35-88eb-4ba730ed52a6,BS2005,malware,S0014
+malware--687c23e4-4e25-4ee7-a870-c5e002511f54,DustySky,malware,S0062
+malware--68dca94f-c11d-421e-9287-7c501108e18c,Duqu,malware,S0038
+malware--691c60e2-273d-4d56-9ce6-b67e0f8719ad,Truvasys,malware,S0178
+malware--69d6f4a9-fcf0-4f51-bca7-597c51ad0bb8,Remsec,malware,S0125
+malware--6a0d0ea9-b2c4-43fe-a552-ac41a3009dc5,Industroyer2,malware,S1072
+malware--6a0ef5d4-fc7c-4dda-85d7-592e4dbdc5d9,Sykipot,malware,S0018
+malware--6a21e3a4-5ffe-4581-af9a-6a54c7536f44,Explosive,malware,S0569
+malware--6a92d80f-cc65-45f6-aa66-3cdea6786b3c,Xbash,malware,S0341
+malware--6b616fc1-1505-48e3-8b2c-0d19337bff38,Rover,malware,S0090
+malware--6b62e336-176f-417b-856a-8552dd8c44e1,Epic,malware,S0091
+malware--6ba1d7ae-d60b-43e6-9f08-a8b787e9d9cb,LightNeuron,malware,S0395
+malware--6c2550d5-a01a-4bbb-a004-6ead348ba623,Peppy,malware,S0643
+malware--6c575670-d14c-4c7f-9b9d-fd1b363e255d,KEYPLUG,malware,S1051
+malware--6cd07296-14aa-403d-9229-6343d03d4752,Cuba,malware,S0625
+malware--6de9cad1-eed2-4e27-b0b5-39fa29349ea0,DEATHRANSOM,malware,S0616
+malware--6e95feb1-78ee-48d3-b421-4d76663b5c49,Clambling,malware,S0660
+malware--6f22487c-dbbf-4a5b-85ca-a8c85e8f2f80,PureCrypter,malware,S9019
+malware--6f6b2353-4b39-40ce-9d6d-d00b7a61e656,Akira,malware,S1129
+malware--6f6f67c9-556d-4459-95c2-78d272190e52,DarkGate,malware,S1111
+malware--6fb36c6f-bb3d-4ed6-9471-cb9933e5c154,Mongall,malware,S1026
+malware--705f0783-5f7d-4491-b6b7-9628e6e006d2,NanHaiShu,malware,S0228
+malware--71fe9df1-1c6f-430c-ab9b-ff3c11074e52,LockBit 3.0,malware,S1202
+malware--7230ded7-3b1a-4d6e-9735-d0ffd47af9f6,SVCReady,malware,S1064
+malware--727afb95-3d0f-4451-b297-362a43909923,ThiefQuest,malware,S0595
+malware--72911fe3-f085-40f7-b4f2-f25a4221fe44,FoggyWeb,malware,S0661
+malware--72b5f07f-5448-4e00-9ff2-08bc193a7b77,NGLite,malware,S1106
+malware--72f54d66-675d-4587-9bd3-4ed09f9522e4,Carbanak,malware,S0030
+malware--7343e208-7cab-45f2-a47b-41ba5e2f0fab,XTunnel,malware,S0117
+malware--73a4793a-ce55-4159-b2a6-208ef29b326f,Hydraq,malware,S0203
+malware--73c4711b-407a-449d-b269-e3b1531fe7a9,SHARPSTATS,malware,S0450
+malware--73d08401-005f-4e1f-90b9-8f45d120879f,Ferocious,malware,S0679
+malware--7451bcf9-e6e6-4a70-bc3d-1599173d0035,HOMEFRY,malware,S0232
+malware--750eb92a-7fdf-451e-9592-1d42357018f1,CreepyDrive,malware,S1023
+malware--751b77e6-af1f-483b-93fe-eddf17f92a64,Caterpillar WebShell,malware,S0572
+malware--754effde-613c-4244-a83e-fb659b2a4d06,Netwalker,malware,S0457
+malware--7551188b-8f91-4d34-8350-0d0c57b2b913,Elise,malware,S0081
+malware--75bba379-4ba1-467e-8c60-ec2b269ee984,USBferry,malware,S0452
+malware--75ecdbf1-c2bb-4afc-a3f9-c8da4de8c661,WannaCry,malware,S0366
+malware--76abb3ef-dafd-4762-97cb-a35379429db4,Gazer,malware,S0168
+malware--76ac7989-c5cc-42e2-93e3-d6c476f01ace,TSCookie,malware,S0436
+malware--76fde8df-3495-47c9-82eb-125c4f7fb621,Latrodectus,malware,S1160
+malware--7724581b-06ff-4d2b-b77c-80dc8d53070b,Saint Bot,malware,S1018
+malware--77ca1aa3-280c-4b67-abaa-e8fb891a8f83,Pay2Key,malware,S0556
+malware--77e0ecf7-ca91-4c06-8012-8e728986a87a,Chaes,malware,S0631
+malware--7908f855-5b5b-4d6a-acbc-af6b45ec27ad,LODEINFO,malware,S9020
+malware--79499993-a8d6-45eb-b343-bf58dea5bdde,Briba,malware,S0204
+malware--7acb15b6-fe2c-4319-b136-6ab36ff0b2d4,CharmPower,malware,S0674
+malware--7b92e996-b535-4159-be16-3c3aee4edf54,MuddyViper,malware,S9032
+malware--7ba0fc46-197d-466d-8b9f-f1c64d5d81e5,TYPEFRAME,malware,S0263
+malware--7bec698a-7e20-4fd3-bb6a-12787770fb1a,3PARA RAT,malware,S0066
+malware--7bef1b56-4870-4e74-b32a-7dd88c390c44,Bundlore,malware,S0482
+malware--7c58fff0-d206-4db1-96b1-e3a9e0e320b9,P8RAT,malware,S0626
+malware--7c8865dc-1bf9-49ce-b5f2-f15abde0909a,Fooder,malware,S9033
+malware--7cc63f0f-f24f-4cda-9e9f-61bde1d52297,VIRTUALPIE,malware,S1218
+malware--7cdfccda-2950-4167-981a-60872ff5d0db,EVILNUM,malware,S0568
+malware--7dbb67c7-270a-40ad-836e-c45f8948aa5a,KOMPROGO,malware,S0156
+malware--7e0f8b0f-716e-494d-827e-310bd6ed709e,SMOKEDHAM,malware,S0649
+malware--7e100ca4-e639-48d9-9a9d-8ad84aa7b448,Mori,malware,S1047
+malware--7e6c2a9d-9dc1-4eb0-b27c-91e8076a9d77,QUADAGENT,malware,S0269
+malware--7f269253-c225-45ff-87c2-5e8ef6dd369f,Sagerunex,malware,S1210
+malware--7f4bbe05-1674-4087-8a16-8f1ad61b6152,TAINTEDSCRIBE,malware,S0586
+malware--7f8730af-f683-423f-9ee1-5f6875a80481,Sys10,malware,S0060
+malware--7fbf1f1e-cbd8-4060-8e3b-7ca0e56ce3fe,LP-Notes,malware,S9036
+malware--800bdfba-6d66-480f-9f45-15845c05cb5d,pngdowner,malware,S0067
+malware--802a874d-7463-4f2a-99e3-6a1f5a919a21,Royal,malware,S1073
+malware--805480f1-6caa-4a67-8ca9-b2b39650d986,BendyBear,malware,S0574
+malware--809bc57b-4d4c-43de-b698-448334ed8185,GlassWorm,malware,S9010
+malware--80a014ba-3fef-4768-990b-37d8bd10d7f4,Uroburos,malware,S0022
+malware--81c57a96-fc8c-4f91-af8e-63e24c2927c2,Metamorfo,malware,S0455
+malware--824a230d-0f6a-4fd0-99df-8d464db2265e,Spica,malware,S1140
+malware--82adb90e-43b8-4bce-9efe-afeba65457b2,Embargo,malware,S1247
+malware--82cb34ba-02b5-432b-b2d2-07f55cbf674d,Trojan.Karagany,malware,S0094
+malware--835a79f1-842d-472d-b8f4-d54b545c341b,Bandook,malware,S0234
+malware--8393dac0-0583-456a-9372-fd81691bca20,PipeMon,malware,S0501
+malware--84c1ecc6-e5a2-4e8a-bf4b-651a618e0053,SYNful Knock,malware,S0519
+malware--858b0f9d-3a2a-437e-a058-afe72154f6da,MagicRAT,malware,S1182
+malware--85b39628-204a-48d2-b377-ec368cbcb7ca,TINYTYPHON,malware,S0131
+malware--86b92f6c-9c05-4c51-b361-4c7bb13e21a1,KONNI,malware,S0356
+malware--876f6a77-fbc5-4e13-ab1a-5611986730a3,T9000,malware,S0098
+malware--8787e86d-8475-4f13-acea-d33eb83b6105,Winnti for Linux,malware,S0430
+malware--880f7b3e-ad27-4158-8b03-d44c9357950b,RAPIDPULSE,malware,S1113
+malware--88c621a7-aef9-4ae0-94e3-1fc87123eb24,gh0st RAT,malware,S0032
+malware--8901ac23-6b50-410c-b0dd-d8174a86f9b3,Shamoon,malware,S0140
+malware--89f63ae4-f229-4a5c-95ad-6f22ed2b5c49,Skeleton Key,malware,S0007
+malware--8a2867f9-e8fc-4bf1-a860-ef6e46311900,DnsSystem,malware,S1021
+malware--8a59f456-79a0-4151-9f56-9b1a67332af2,MoleNet,malware,S0553
+malware--8ab98e25-1672-4b5f-a2fb-e60f08a5ea9e,CORALDECK,malware,S0212
+malware--8ae43c46-57ef-47d5-a77a-eebb35628db2,JHUHUGIT,malware,S0044
+malware--8b880b41-5139-4807-baa9-309690218719,SPACESHIP,malware,S0035
+malware--8bd47506-29ae-44ea-a5c1-c57e8a1ab6b0,BLUELIGHT,malware,S0657
+malware--8bdfe255-e658-4ddd-a11c-b854762e451d,KGH_SPY,malware,S0526
+malware--8be7c69e-d8e3-4970-9668-61de08e508cc,down_new,malware,S0472
+malware--8beac7c2-48d2-4cd9-9b15-6c452f38ac06,Ixeshe,malware,S0015
+malware--8c050cea-86e1-4b63-bf21-7af4fa483349,Micropsia,malware,S0339
+malware--8c1d01ff-fdc0-4586-99bd-c248e0761af5,Kerrdown,malware,S0585
+malware--8c553311-0baa-4146-997a-f79acef3d831,RARSTONE,malware,S0055
+malware--8c8e8b01-b4b1-479b-a7a9-78c40a12b916,RedLine Stealer,malware,S1240
+malware--8caa18af-4758-4fd3-9600-e8af579e89ed,VBShower,malware,S0442
+malware--8d1f89fd-4dde-40ab-80e0-a7b80249162e,BPFDoor,malware,S1161
+malware--8d242fb4-9033-4f13-8a88-4b9b4bcd9a53,Black Basta,malware,S1070
+malware--8d8518db-0f52-4f3c-8017-01389a8522bb,ZeroCleare,malware,S1151
+malware--8d9e758b-735f-4cbc-ba7c-32cd15138b2a,Catchamas,malware,S0261
+malware--8dbadf80-468c-4a62-b817-4e4d8b606887,StoneDrill,malware,S0380
+malware--8e101fdd-9f7f-4916-bb04-6bd9e94c129c,OopsIE,malware,S0264
+malware--8e461ca3-0996-4e6e-a0df-e2a5bbc51ebc,4H RAT,malware,S0065
+malware--8ec6e3b4-b06d-4805-b6aa-af916acc2122,RogueRobin,malware,S0270
+malware--8f423bd7-6ca7-4303-9e85-008c7ad5fdaa,Attor,malware,S0438
+malware--8f460983-1bbb-4e7e-8094-f0b5e720f658,DealersChoice,malware,S0243
+malware--8fc6c9e7-a162-4ca4-a488-f1819e9a7b06,SQLRat,malware,S0390
+malware--9020f5c7-efde-4125-a4f1-1b70f1274ddd,LitePower,malware,S0680
+malware--909617c3-6d87-4330-8f32-bd3af38c3b92,MegaCortex,malware,S0576
+malware--91000a8a-58cc-4aba-9ad0-993ad6302b86,StreamEx,malware,S0142
+malware--919a056e-5104-43b9-ad55-2ac929108b71,BoxCaon,malware,S0651
+malware--91c57ed3-7c32-4c68-b388-7db00cb8dac6,NightClub,malware,S1090
+malware--925a6c52-5cf0-4fec-99de-b0d6917d8593,Crutch,malware,S0538
+malware--929d0d4d-b7c6-4ee8-81eb-43c849294e27,Akira _v2,malware,S1194
+malware--92b03a94-7147-4952-9d5a-b4d24da7487c,SDBbot,malware,S0461
+malware--92b55426-109f-4d93-899f-1833ce91ff90,Mosquito,malware,S0256
+malware--92ec0cbd-2c30-44a2-b270-73f4ec949841,RTM,malware,S0148
+malware--93289ecf-4d15-4d6b-a9c3-4ab27e145ef4,QUIETCANARY,malware,S1076
+malware--94379dec-5c87-49db-b36e-66abc0b81344,Derusbi,malware,S0021
+malware--9454bb5d-3bdb-40f9-a878-b5fb446ded3d,BlackByte Ransomware,malware,S1180
+malware--9491a623-5861-4d0a-9958-8c05d0d17442,PHPsert,malware,S9028
+malware--94d6d788-07bb-4dcc-b62f-e02626b00108,SodaMaster,malware,S0627
+malware--95047f03-4811-4300-922e-1ba937d53a61,Hikit,malware,S0009
+malware--951313b3-6064-4ce0-b4b6-a153c3973da7,StrelaStealer,malware,S1183
+malware--958b5d06-8bb0-4c5b-a2e7-0130fe654ac7,Grandoreiro,malware,S0531
+malware--959f3b19-2dc8-48d5-8942-c66813a5101a,WellMail,malware,S0515
+malware--95e2cbae-d82c-4f7b-b63c-16462015d35d,LiteDuke,malware,S0513
+malware--96566860-9f11-4b6f-964d-1c924e4f24a4,Starloader,malware,S0188
+malware--96b08451-b27a-4ff6-893f-790e26393a8e,Sakula,malware,S0074
+malware--96eca9b9-b37f-42f1-96dc-a2c441403194,VaporRage,malware,S0636
+malware--9752aef4-a1f3-4328-929f-b64eb0536090,RawPOS,malware,S0169
+malware--979adb5a-dc30-48f0-9e3d-9a26d866928c,Sibot,malware,S0589
+malware--97cfbdc6-504d-41e9-a46c-78a9f806ff0d,ZxxZ,malware,S1013
+malware--97da6467-c9c5-4eb0-84d4-1234e937e534,Caminho,malware,S9016
+malware--988976ff-beeb-4fb5-b07d-ca7437ea66e8,Tarrask,malware,S1011
+malware--98943603-5be6-4551-8c98-bbaf0d229d39,GoBear,malware,S1197
+malware--98e8a977-3416-43aa-87fa-33e287e9c14c,WINDSHIELD,malware,S0155
+malware--99164b38-1775-40bc-b77b-a2373b14540a,Drovorub,malware,S0502
+malware--99854cc8-f202-4e03-aa0a-4f8a4af93229,Shark,malware,S1019
+malware--99fdf3b4-96ef-4ab9-b191-fc683441cad0,Bazar,malware,S0534
+malware--9a097d18-d15f-4635-a4f1-189df7efdc40,PULSECHECK,malware,S1108
+malware--9abdda30-08e0-4ab1-9cf0-d447654c6de9,Kobalos,malware,S0641
+malware--9af05de0-bc09-4511-a350-5eb8b06185c1,BadPatch,malware,S0337
+malware--9b19d6b4-cfcb-492f-8ca8-8449e7331573,MESSAGETAP,malware,S0443
+malware--9b325b06-35a1-457d-be46-a4ecc0b7ff0c,RATANKBA,malware,S0241
+malware--9c10cede-c0bb-4c5c-91c0-8baec30abaf6,SUGARDUMP,malware,S1042
+malware--9c629607-03e4-4952-b481-2d54221d2783,XLoader,malware,S1207
+malware--9ca488bd-9587-48ef-b923-1743523e63b2,SOUNDBITE,malware,S0157
+malware--9dbdadb6-fdbf-490f-a35f-38762d06a0d2,BADCALL,malware,S0245
+malware--9e2bba94-950b-4fcf-8070-cb3f816c5f4e,hcdLoader,malware,S0071
+malware--9e9b9415-a7df-406b-b14d-92bfe6809fbe,Nidiran,malware,S0118
+malware--9ea525fa-b0a9-4dde-84f2-bcea0137b3c1,MoonWind,malware,S0149
+malware--9edc41d1-a13d-4acf-b400-d47fb2f6809d,HiddenFace,malware,S9023
+malware--9fd4e24b-3b12-4c7c-925f-226e2e3c3758,CorKLOG,malware,S1235
+malware--a020a61c-423f-4195-8c46-ba1d21abba37,Ryuk,malware,S0446
+malware--a04d9a4c-bb52-40bf-98ec-e350c2d6a862,Cryptoistic,malware,S0498
+malware--a0ab8a96-40c9-4483-8a54-3fafa6d6007a,HermeticWiper,malware,S0697
+malware--a0ebedca-d558-4e48-8ff7-4bf76208d90c,ABK,malware,S0469
+malware--a19c1197-9414-46e3-986f-0f609ff4a46b,Pysa,malware,S0583
+malware--a19c49aa-36fe-4c05-b817-23e1c7a7d085,Wiper,malware,S0041
+malware--a2282af0-f9dd-4373-9b92-eaf9e11e0c71,Final1stspy,malware,S0355
+malware--a36eedea-9523-4abb-96e8-205f171ee763,MgBot,malware,S1146
+malware--a394448a-4576-41b8-81cc-9b61abad94ab,ccf32,malware,S1043
+malware--a43e55c9-0b7c-42c0-81de-b7a42d724db9,Kapeka,malware,S1190
+malware--a4578560-42cf-4075-9fa2-056f0058c881,LockBit 2.0,malware,S1199
+malware--a49725db-4a55-44cd-aefa-78b35d2d8641,OilCheck,malware,S1171
+malware--a4f57468-fbd5-49e4-8476-52088220b92d,Zebrocy,malware,S0251
+malware--a545456a-f9a7-47ad-9ea6-8b017def38d1,Pandora,malware,S0664
+malware--a5528622-3a8a-4633-86ce-8cdaf8423858,FinFisher,malware,S0182
+malware--a5575606-9b85-4e3d-9cd2-40ef30e3672d,SpeakUp,malware,S0374
+malware--a5789a26-2b7b-4b2d-a25f-31182468d4bb,LunarMail,malware,S1142
+malware--a5818d36-e9b0-46da-842d-b727a5e36ea6,WARPWIRE,malware,S1116
+malware--a5e91d50-24fa-44ec-9894-39a88f658cea,CrossRAT,malware,S0235
+malware--a60657fa-e2e7-4f8f-8128-a882534ae8c5,OwaAuth,malware,S0072
+malware--a705b085-1eae-455e-8f4d-842483d814eb,Cadelspy,malware,S0454
+malware--a7881f21-e978-4fe4-af56-92c9416a2616,Cobalt Strike,malware,S0154
+malware--a87c8100-8735-440e-8ee4-27aabb643592,SampleCheck5000,malware,S1168
+malware--a8839c95-029f-44cf-8f3d-a3cf2039e927,SUNBURST,malware,S0559
+malware--a8a778f5-0035-4870-bb25-53dc05029586,EvilBunny,malware,S0396
+malware--a8d3d497-2da9-4797-8e0b-ed176be08654,Wingbird,malware,S0176
+malware--aa1462a1-d065-416c-b354-bedd04998c7f,Cobian RAT,malware,S0338
+malware--aad11e34-02ca-4220-91cd-2ed420af4db3,HotCroissant,malware,S0431
+malware--aae22730-e571-4d17-b037-65f2a3e26213,ServHelper,malware,S0382
+malware--aaf3fa65-8b27-4e68-91de-2b7738fe4c82,JCry,malware,S0389
+malware--ab3580c8-8435-4117-aace-3d9fbe46aa56,Unknown Logger,malware,S0130
+malware--ac61f1f9-7bb1-465e-9b8a-c2ce8e88baf5,REvil,malware,S0496
+malware--ad4f146f-e3ec-444a-ba71-24bffd7f0f8e,RIPTIDE,malware,S0003
+malware--ade37ada-14af-4b44-b36c-210eec255d53,Valak,malware,S0476
+malware--ae91fb8f-5031-4f57-9839-e3be3ed503f0,Samurai,malware,S1099
+malware--ae9d818d-95d0-41da-b045-9cabea1ca164,PinchDuke,malware,S0048
+malware--aea6d6b8-d832-4c90-a1bb-f52c6684db6c,Milan,malware,S1015
+malware--af2ad3b7-ab6a-4807-91fd-51bcaff9acbb,USBStealer,malware,S0136
+malware--b00f90b6-c75c-4bfd-b813-ca9e6c9ebf29,OSX_OCEANLOTUS.D,malware,S0352
+malware--b0381480-d5ba-4dd8-a39e-fb8f1afea3a0,OilBooster,malware,S1172
+malware--b0f13390-cec7-4814-b37c-ccec01887faa,CCBkdr,malware,S0222
+malware--b136d088-a829-432c-ac26-5529c26d4c7e,OnionDuke,malware,S0052
+malware--b143dfa4-e944-43ff-8429-bfffc308c517,Taidoor,malware,S0011
+malware--b1de6916-7a22-4460-8d26-6b5483ffaa2a,SHIPSHAPE,malware,S0028
+malware--b2203c59-4089-4ee4-bfe1-28fa25f0dbfe,Cherry Picker,malware,S0107
+malware--b2b0b946-be0a-4a7f-9c32-a2e5211d1cd9,SUPERNOVA,malware,S0578
+malware--b2c5d3ca-b43a-4888-ad8d-e2d43497bf85,P2P ZeuS,malware,S0016
+malware--b2d134a1-7bd5-4293-94d4-8fc978cb1cd7,Kivars,malware,S0437
+malware--b30d999d-64e0-4e35-9856-884e4b83d611,CaddyWiper,malware,S0693
+malware--b350b47f-88fe-4921-8538-6d9c59bac84e,Cyclops Blink,malware,S0687
+malware--b42378e0-f147-496f-992a-26a49705395b,PoisonIvy,malware,S0012
+malware--b45747dc-87ca-4597-a245-7e16a61bc491,Seasalt,malware,S0345
+malware--b4783be3-35d9-4a56-ac8d-1f3e1c9d9a84,NativeZone,malware,S0637
+malware--b4d80f8b-d2b9-4448-8844-4bef777ed676,NanoCore,malware,S0336
+malware--b51797f7-57da-4210-b8ac-b8632ee75d70,TajMahal,malware,S0467
+malware--b57f419e-8b12-49d3-886b-145383725dcd,PLEAD,malware,S0435
+malware--b5a8fb8b-4ff1-43e5-a1ad-75ae565f5175,Raccoon Stealer,malware,S1148
+malware--b5dc19b7-588d-403b-848d-c868bd61ffa1,IPsec Helper,malware,S1132
+malware--b6b3dfc7-9a81-43ff-ac04-698bad48973a,Daserf,malware,S0187
+malware--b7010785-699f-412f-ba49-524da6033c76,GoldFinder,malware,S0597
+malware--b7e9880a-7a7c-4162-bddb-e28e8ef2bf1f,Carbon,malware,S0335
+malware--b82b9e25-e37b-4f7c-b1f0-2c2eea4f4be9,TRAILBLAZE,malware,S9012
+malware--b865dded-0553-4962-a44b-6fe7863effed,LoJax,malware,S0397
+malware--b879758f-bbc4-4cab-b5ba-177ac9b009b4,Cardinal RAT,malware,S0348
+malware--b8d48deb-450c-44f6-a934-ac8765aa89cb,DanBot,malware,S1014
+malware--b8eb28e4-48a6-40ae-951a-328714f75eda,BISCUIT,malware,S0017
+malware--b8fdef82-d2cf-4948-8949-6466357b1be1,Calisto,malware,S0274
+malware--b921a2fa-09fe-46b8-bd3c-8118781bf1f8,Solar,malware,S1166
+malware--b96680d1-5eb3-4f07-b95c-00ab904ac236,Pisloader,malware,S0124
+malware--b9704a7d-feef-4af9-8898-5280f1686326,GoldenSpy,malware,S0493
+malware--b9799466-9dd7-4098-b2d6-f999ce50b9a8,Gold Dragon,malware,S0249
+malware--b9eec47e-98f4-4b3c-b574-3fa8a87ebe05,RGDoor,malware,S0258
+malware--ba09b86c-1c40-4ff1-bda0-0d8c4ca35997,Ramsay,malware,S0458
+malware--bae6edd1-eb36-4581-ba7e-6cbfe0e24eac,Neo-reGeorg,malware,S1189
+malware--bb3c1098-d654-4620-bf40-694386d28921,FakeM,malware,S0076
+malware--bb6f2a5c-dbc9-45b0-bd3f-a0b7849959c2,AshTag,malware,S9031
+malware--bbcd7a02-ef24-4171-ac94-a93540173b94,Carberp,malware,S0484
+malware--bcaae558-9697-47a2-9ec7-c75000ddf58c,FRAMESTING,malware,S1120
+malware--bd0536d7-b081-43ae-a773-cfb057c5b988,HARDRAIN,malware,S0246
+malware--bd2ebee8-7c38-408a-871d-221012104222,NKAbuse,malware,S1107
+malware--bd7a9e13-69fa-4243-a5e5-04326a63f9f2,Pillowmint,malware,S0517
+malware--bdad6f3b-de88-42fa-9295-d29b5271808e,TrailBlazer,malware,S0682
+malware--bdb27a1d-1844-42f1-a0c0-826027ae0326,Revenge RAT,malware,S0379
+malware--bdee9574-7479-4073-a7dc-e86d8acd073a,MacMa,malware,S1016
+malware--be25c1c0-1590-4219-a3d5-6f31799d1d1b,FunnyDream,malware,S1044
+malware--be471c69-12d5-4bcc-9dad-3d42c3dbca4b,ROADSWEEP,malware,S1150
+malware--bf48e7f8-752c-4ce8-bf8f-748edacd8fa6,SUNSPOT,malware,S0562
+malware--bfcb4a75-b6f0-489b-b506-836bfba3d70e,MOPSLED,malware,S1221
+malware--bfd2738c-8b43-43c3-bc9f-d523c8e88bf4,More_eggs,malware,S0284
+malware--c009560a-f097-45a3-8f9f-78ec1440a783,SysUpdate,malware,S0663
+malware--c0c45d38-fe57-4cd4-b2b2-9ecd0ddd4ca9,TinyZBot,malware,S0004
+malware--c113230f-f044-423b-af63-9b63c802f5ae,OutSteel,malware,S1017
+malware--c13d9621-aca7-436b-ab3d-3a95badb3d00,BackConfig,malware,S0475
+malware--c19d19ae-dd58-4584-8469-966bbeaa80e3,PowGoop,malware,S1046
+malware--c21edbd1-a0a4-4c3c-9b22-4a49634186c3,ANELLDR,malware,S9027
+malware--c2417bab-3189-4d4d-9d60-96de2cdaf0ab,Kwampirs,malware,S0236
+malware--c251e4a5-9a2e-4166-8e42-442af75c3b9a,Nerex,malware,S0210
+malware--c26f1c05-b861-4970-94dc-2f7f921a3074,BoomBox,malware,S0635
+malware--c46eb8e6-bf29-4696-8008-3ddb0b4ca470,DEADEYE,malware,S1052
+malware--c4de7d83-e875-4c88-8b5d-06c41e5b7e79,PUNCHTRACK,malware,S0197
+malware--c541efb4-e7b1-4ad6-9da8-b4e113f5dd42,Proton,malware,S0279
+malware--c55e0410-842d-4365-a2c8-26c0330f85b8,LAMEHUG,malware,S9035
+malware--c5e9cb46-aced-466c-85ea-7db5572ad9ec,Trojan.Mebromi,malware,S0001
+malware--c5ec3344-e156-4b41-accb-274362e5dae8,Mango,malware,S1169
+malware--c8b6cc43-ce61-42ae-87f3-a5f10526f952,InnaputRAT,malware,S0259
+malware--c93e3079-43fb-4d8d-9e99-db63d07eadc9,WIREFIRE,malware,S1115
+malware--c984b414-b766-44c5-814a-2fe96c913c12,Kessel,malware,S0487
+malware--c9b99d03-ff11-4a48-95f0-82660d582c25,GrimAgent,malware,S0632
+malware--c9ccc4df-1f56-49e7-ad57-b383e1451688,LookBack,malware,S0582
+malware--ca0fead6-5277-427a-825b-42ff1fbe476e,STEADYPULSE,malware,S1112
+malware--ca3f5123-b853-45ef-83cb-1d1bca22e03f,PHASEJAM,malware,S9014
+malware--cad3ba95-8c89-4146-ab10-08daa813f9de,Clop,malware,S0611
+malware--cafd0bf8-2b9c-46c7-ae3c-3e0f42c5062e,NetTraveler,malware,S0033
+malware--cb444a16-3ea5-4a91-88c6-f329adcb8af3,YAHOYAH,malware,S0388
+malware--cb741463-f0fe-42e0-8d45-bc7e8335f5ae,Lokibot,malware,S0447
+malware--cb7bcf6f-085f-41db-81ee-4b68481661b5,CallMe,malware,S0077
+malware--cba78a1c-186f-4112-9e6a-be1839f030f7,ROCKBOOT,malware,S0112
+malware--cbf646f1-7db5-4dc6-808b-0094313949df,CloudDuke,malware,S0054
+malware--cc4c1287-9c86-4447-810c-744f3880ec37,Egregor,malware,S0554
+malware--cc5497f7-a9e8-436f-94da-b2b4a9b9ad3c,PoetRAT,malware,S0428
+malware--ccd61dfc-b03f-4689-8c18-7c97eab08472,CHOPSTICK,malware,S0023
+malware--cf8b27df-c494-4a0c-b093-556a80ad2bcf,StealBit,malware,S1200
+malware--cf8df906-179c-4a78-bd6e-6605e30f6624,FELIXROOT,malware,S0267
+malware--cfc75b0d-e579-40ae-ad07-a1ce00d49a6c,ZxShell,malware,S0412
+malware--d0270367-37fc-471e-9206-483582c5f47d,RIFLESPINE,malware,S1222
+malware--d1008b78-960c-4b36-bdc4-39a734e1e4e3,SLIGHTPULSE,malware,S1110
+malware--d1183cb9-258e-4f2f-8415-50ac8252c49e,NDiskMonitor,malware,S0272
+malware--d1531eaa-9e17-473e-a680-3298469662c3,CoinTicker,malware,S0369
+malware--d186c1d6-e3ac-4c3d-a534-9ddfeb8c57bb,DDKONG,malware,S0255
+malware--d18cb958-f4ad-4fb3-bb4f-e8994d206550,Penquin,malware,S0587
+malware--d1974f35-0e06-478e-bc74-7530545d814b,SPAWNCHIMERA,malware,S9024
+malware--d1b7830a-fced-4be3-a99c-f495af9d9e1b,BabyShark,malware,S0414
+malware--d20b397a-ea47-48a9-b503-2e2a3551e11d,Cannon,malware,S0351
+malware--d23de441-f9cf-4802-b1ff-f588a11a896b,CreepySnail,malware,S1024
+malware--d2c7f8ad-3b50-4cfa-bbb1-799eff06fb40,build_downer,malware,S0471
+malware--d3105fb5-c494-4fd1-a7be-414eab9e0c96,Melcoz,malware,S0530
+malware--d3afa961-a80c-4043-9509-282cdf69ab21,Winnti for Windows,malware,S0141
+malware--d52291b4-bb23-45a8-aef0-3dc7e986ba15,PowerPunch,malware,S0685
+malware--d5268dfb-ae2b-4e0e-ac07-02a460613d8a,BONDUPDATER,malware,S0360
+malware--d6748457-75c2-4989-a41f-2d017994057e,Troll Stealer,malware,S1196
+malware--d69c8146-ab35-4d50-8382-6fc80e641d43,BLACKCOFFEE,malware,S0069
+malware--d6aefbbf-fbef-485a-973e-b5403d8f8b18,BFG Agonizer,malware,S1136
+malware--d6b3fcd0-1c86-4350-96f0-965ed02fcc51,Ebury,malware,S0377
+malware--d6e55656-e43f-411f-a7af-45df650471c5,Kinsing,malware,S0599
+malware--d79b1800-3b5d-4a4f-8863-8251eca793e2,PITSTOP,malware,S1123
+malware--d79e7a60-5de9-448e-a074-f95d2d80f8d0,Meteor,malware,S0688
+malware--d906e6f7-434c-44c0-b51a-ed50af8f7945,njRAT,malware,S0385
+malware--d9765cbd-4c88-4805-ba98-4c6ccb56b864,ZIPLINE,malware,S1114
+malware--d9f7383c-95ec-4080-bbce-121c9384457b,Maze,malware,S0449
+malware--da2ef4a9-7cbe-400a-a379-e2f230f28db3,BOOTRASH,malware,S0114
+malware--da43312a-0188-4949-bab3-0df9a5df0aba,HIUPAN,malware,S1230
+malware--da5880b4-f7da-4869-85f2-e0aba84b8565,ComRAT,malware,S0126
+malware--db1355a7-e5c9-4e2c-8da7-eccf2ae9bf5c,TURNEDUP,malware,S0199
+malware--dc5d1a33-62aa-4a0c-aa8c-589b87beb11e,ChChes,malware,S0144
+malware--dcac85c1-6485-4790-84f6-de5e6f6b91dd,PowerStallion,malware,S0393
+malware--dcd9548e-df9e-47c2-81f3-bc084289959d,ANDROMEDA,malware,S1074
+malware--dd2ad3d7-d7ef-4af5-a919-bfe8f2571705,Manjusaka,malware,S1156
+malware--dd889a55-fb2c-4ec7-8e9f-c399939a49e1,IceApple,malware,S1022
+malware--de376fb9-1093-4f59-8d13-aed61042701d,Shai-Hulud,malware,S9008
+malware--de6cb631-52f6-4169-a73b-7965390b0c30,JPIN,malware,S0201
+malware--df0b59fe-0193-49ea-84e1-9207139c716c,VIRTUALPITA,malware,S1217
+malware--df350889-4de9-44e5-8cb3-888b8343e97c,metaMain,malware,S1059
+malware--df4cd566-ff2f-4d08-976d-8c86e95782de,SideTwist,malware,S0610
+malware--df9b350b-d4f9-4e79-a826-75cc75fbc1eb,KOCTOPUS,malware,S0669
+malware--dfa03c7d-79ed-4ce2-b9d1-ddc9dbf56ad2,MechaFlounder,malware,S0459
+malware--dfb5fa9b-3051-4b97-8035-08f80aef945b,Psylo,malware,S0078
+malware--dff90475-9f72-41a6-84ed-1fbefd3874c0,Heyoka Backdoor,malware,S1027
+malware--e066bf86-9cfb-407a-9d25-26fd5d91e360,HTTPBrowser,malware,S0070
+malware--e110c9c6-7691-4bcb-874d-3d83a63c06c2,BRUSHFIRE,malware,S9011
+malware--e1161124-f22e-487f-9d5f-ed8efc8dcd61,Mis-Type,malware,S0084
+malware--e1284931-3f85-4262-a641-9ae8bb0576a0,LunarWeb,malware,S1141
+malware--e14085cb-0e8d-4be6-92ba-e3b93ee5978f,XCSSET,malware,S0658
+malware--e1445afd-c359-45ed-8f27-626dc4d5e157,Disco,malware,S1088
+malware--e170995d-4f61-4f17-b60e-04f9a06ee517,Dipsind,malware,S0200
+malware--e2031fd5-02c2-43d4-85e2-b64f474530c2,Octopus,malware,S0340
+malware--e221eb77-1502-4129-af1d-fe1ad55e7ec6,KillDisk,malware,S0607
+malware--e23d2777-b85d-44fc-861e-9149d399fbb9,Qilin,malware,S1242
+malware--e2d34c63-6f5a-41f5-86a2-e2380f27f858,AppleJeus,malware,S0584
+malware--e33e4603-afab-402d-b2a1-248d435b5fe0,SoreFang,malware,S0516
+malware--e355fc84-6f3c-4888-8e0a-d7fa9c378532,STARWHALE,malware,S1037
+malware--e3cedcfe-6515-4348-af65-7f2c4157bf0d,MirageFox,malware,S0280
+malware--e401d4fe-f0c9-44f0-98e6-f93487678808,Industroyer,malware,S0604
+malware--e4160979-b9bc-4f58-acbe-1d921ebbc122,LazyWiper,malware,S9039
+malware--e48df773-7c95-4a4c-ba70-ea3d15900148,DownPaper,malware,S0186
+malware--e494ad79-37ee-4cd0-866b-299c521d8b94,Socksbot,malware,S0273
+malware--e4feffc2-53d1-45c9-904e-adb9faca0d15,Pcexter,malware,S1102
+malware--e669bb87-f773-4c7b-bfcc-a9ffebfdd8d4,HIDEDRV,malware,S0135
+malware--e6ef745b-077f-42e1-a37d-29eecff9c754,CozyCar,malware,S0046
+malware--e7863f5d-cb6a-4f81-8804-0a635eec160a,Kevin,malware,S1020
+malware--e7a5229f-05eb-440e-b982-9a6d2b2b87c8,Agent Tesla,malware,S0331
+malware--e811ff6a-4cef-4856-a6ae-a7daf9ed39ae,Pasam,malware,S0208
+malware--e8268361-a599-4e45-bd3f-71c8c7e700c0,httpclient,malware,S0068
+malware--e8545794-b98c-492b-a5b3-4b5a02682e37,POWERSTATS,malware,S0223
+malware--e85cae1a-bce3-4ac4-b36b-b00acac0567b,POWERTON,malware,S0371
+malware--e91d3543-ca5d-474b-8b20-5a753ebc6e49,StarProxy,malware,S1227
+malware--e928333f-f3df-4039-9b8b-556c2add0e42,ECCENTRICBANDWAGON,malware,S0593
+malware--e9595678-d269-469e-ae6b-75e49259de63,BADNEWS,malware,S0128
+malware--e9c72c02-b55a-4852-b2eb-c7031d215414,DRYHOOK,malware,S9013
+malware--e9e9bfe2-76f4-4870-a2a1-b7af89808613,Linfo,malware,S0211
+malware--eac3d77f-2b7b-4599-ba74-948dc16633ad,Goopy,malware,S0477
+malware--ec9e00dd-0313-4d5b-8105-c20aa47abffc,ShadowPad,malware,S0596
+malware--ecc2f65a-b452-4eaf-9689-7e181f17f7a5,Remexi,malware,S0375
+malware--edb24a93-1f7a-4bbf-a738-1397a14662c6,Astaroth,malware,S0373
+malware--edc5e045-5401-42bb-ad92-52b5b2ee0de9,QakBot,malware,S0650
+malware--eddb863e-fc77-41c1-86e9-5210d6d58b88,DOWNIISSA,malware,S9021
+malware--edf5aee2-9b1c-4252-8e64-25b12f14c8b3,SYSCON,malware,S0464
+malware--eed7b988-0279-4c4f-bfa9-d81f5444a04b,Crocodilus,malware,S9004
+malware--eedc01d5-95e6-4d21-bcd4-1121b1df4586,CookieMiner,malware,S0492
+malware--ef2247bf-8062-404b-894f-d65d00564817,Hancitor,malware,S0499
+malware--efa7c4d6-8e30-41d9-a8fd-26dc337f4a1b,Gelsemium,malware,S0666
+malware--efece7e8-e40b-49c2-9f84-c55c5c93d05c,jRAT,malware,S0283
+malware--eff1a885-6f90-42a1-901f-eef6e7a1905e,Helminth,malware,S0170
+malware--f01e2711-4b48-4192-a2e8-5f56c945ca19,Dridex,malware,S0384
+malware--f0fc920e-57a3-4af5-89be-9ea594c8b1ea,BBK,malware,S0470
+malware--f108215f-3487-489d-be8b-80e346d32518,Komplex,malware,S0162
+malware--f1314e75-ada8-49f4-b281-b1fb8b48f2a7,OSX/Shlayer,malware,S0402
+malware--f25aab1a-0cef-4910-a85d-bb38b32ea41a,Denis,malware,S0354
+malware--f25d4207-25b2-4bb0-a17a-403943c670ad,INC Ransomware,malware,S1139
+malware--f2e6af17-3828-4f10-88e7-343591618ddb,DEADWOOD,malware,S1134
+malware--f2e8c7a1-cae1-45c4-baf0-6f21bdcbb2c2,GLOOXMAIL,malware,S0026
+malware--f36b2598-515f-4345-84e5-5ccde253edbe,Dok,malware,S0281
+malware--f39c6d39-0165-46db-a7ae-43341c428d22,SplatCloak,malware,S1234
+malware--f3f1fbed-7e29-49cb-8579-4a378f858deb,Waterbear,malware,S0579
+malware--f464354c-7103-47c6-969b-8766f0157ed2,FIVEHANDS,malware,S0618
+malware--f4c80d39-ce10-4f74-9b50-a7e3f5df1f2e,Comnie,malware,S0244
+malware--f4d8a2d6-c684-453a-8a14-cf4a94f755c5,Vasport,malware,S0207
+malware--f5352566-1a64-49ac-8f7f-97e1d1a03300,AutoIt backdoor,malware,S0129
+malware--f559f945-eb8b-48b1-904c-68568deebed3,JSS Loader,malware,S0648
+malware--f6ae7a52-f3b6-4525-9daf-640c083f006e,PHOREAL,malware,S0158
+malware--f6d1d2cb-12f5-4221-9636-44606ea1f3f8,OSInfo,malware,S0165
+malware--f72251cb-2be5-421f-a081-99c29a1209e7,MacSpy,malware,S0282
+malware--f74a5069-015d-4404-83ad-5ca01056c0dc,Lizar,malware,S0681
+malware--f8774023-8021-4ece-9aca-383ac89d2759,Dtrack,malware,S0567
+malware--f8dfbc54-b070-4224-b560-79aaa5f835bd,H1N1,malware,S0132
+malware--f8fc98ac-ad6d-44db-b6e2-f0c6eb4eace4,SLOWPULSE,malware,S1104
+malware--f931a0b9-0361-4b1b-bacf-955062c35746,Seth-Locker,malware,S0639
+malware--f99f3dcc-683f-4936-8791-075ac5e58f10,LoudMiner,malware,S0451
+malware--f9b05f33-d45d-4e4d-aafe-c208d38a0080,Azorult,malware,S0344
+malware--fa766a65-5136-4ff3-8429-36d08eaa0100,BitPaymer,malware,S0570
+malware--fb261c56-b80e-43a9-8351-c84081e7213d,BACKSPACE,malware,S0031
+malware--fb28627c-d6ea-4c35-b138-ab5e96ae5445,Zox,malware,S0672
+malware--fb4e3792-e915-4fdd-a9cd-92dfa2ace7aa,UPPERCUT,malware,S0275
+malware--fb575479-14ef-41e9-bfab-0b7cf10bec73,ADVSTORESHELL,malware,S0045
+malware--fb78294a-7d7a-4d38-8ad0-92e67fddc9f0,StrifeWater,malware,S1034
+malware--fbb470da-1d44-4f29-bbb3-9efbe20f94a3,Mivast,malware,S0080
+malware--fc774af4-533b-4724-96d2-ac1026316794,HiddenWasp,malware,S0394
+malware--fde19a18-e502-467f-be14-58c71b4e7f4b,WarzoneRAT,malware,S0670
+malware--fde50aaa-f5de-4cb8-989a-babb57d6a704,Net Crawler,malware,S0056
+malware--feb2d7bb-aacb-48df-ad04-ccf41a30cd90,SLOTHFULMEDIA,malware,S0533
+malware--fece06b7-d4b1-42cf-b81a-5323c917546e,FALLCHILL,malware,S0181
+malware--fedd9fcd-1f9c-4be0-9d84-f31e88eb6664,XORIndex Loader,malware,S1248
+malware--ff41b9b6-4c1d-407b-a7e2-835109c8dbc5,Small Sieve,malware,S1035
+malware--ff6840c9-4c87-4d07-bbb6-9f50aa33d498,Flame,malware,S0143
+malware--ff7ed9c1-dca3-4e62-9da6-72c5d388b8fa,HermeticWizard,malware,S0698
+tool--03342581-f790-4f03-ba41-e82e67392e23,Net,tool,S0039
+tool--03c6e0ea-96d3-4b23-9afb-05055663cf4b,RemoteUtilities,tool,S0592
+tool--05fb53c8-e2ac-4e17-a0c9-a0825e1198bf,Covenant,tool,S1155
+tool--0630d1a7-54da-4a48-a6af-eb8a62b13c17,NPPSPY,tool,S1131
+tool--066b057c-944e-4cfc-b654-e3dfba04b926,BloodHound,tool,S0521
+tool--080f872e-f1a3-4d42-bb00-9eb55949f6a9,Diskpart,tool,S9002
+tool--0a68f1f1-da74-4d28-8d9a-696c082706cc,certutil,tool,S0160
+tool--0c8465c0-d0b4-4670-992e-4eee8d7ff952,at,tool,S0110
+tool--102c3898-85e0-43ee-ae28-62a0a3ed9507,UACMe,tool,S0116
+tool--115f88dd-0618-4389-83cb-98d33ae81848,ShimRatReporter,tool,S0445
+tool--11f8d7eb-1927-4806-9267-3a11d4d4d6be,Sliver,tool,S0633
+tool--1244e058-fa10-48cb-b484-0bcf671107ae,SILENTTRINITY,tool,S0692
+tool--13cd9151-83b7-410d-9f98-25d0f0d1d80d,PowerSploit,tool,S0194
+tool--1b3b8f96-43b1-4460-8e02-1f53d7802fb9,Pacu,tool,S1091
+tool--1eb9627d-a661-4db6-bf53-41b7dcc63087,evilginx2,tool,S9003
+tool--242f3da3-4425-4d11-8f5c-b842886da966,Windows Credential Editor,tool,S0005
+tool--26c87906-d750-42c5-946c-d4162c73fc7b,Impacket,tool,S0357
+tool--294e2560-bd48-44b2-9da2-833b5588ad11,ipconfig,tool,S0100
+tool--2c5281dd-b5fd-4531-8aea-c1bf8a0f8756,AADInternals,tool,S0677
+tool--2e45723a-31da-4a7e-aaa6-e01998a6788f,Tasklist,tool,S0057
+tool--2f481072-e9f8-4452-be00-d1d7e43c2edc,DCRAT,tool,S9017
+tool--2f7f03bb-f367-4a5a-ad9b-310a12a48906,ngrok,tool,S0508
+tool--2fab555f-7664-4623-b4e0-1675ae38190b,Lslsass,tool,S0121
+tool--30489451-5886-4c46-90c9-0dff9adc5252,Arp,tool,S0099
+tool--33b9e38f-103c-412d-bdcf-904a91fff1e4,spwebmember,tool,S0227
+tool--3433a9e8-1c47-4320-b9bf-ed449061d1c3,Empire,tool,S0363
+tool--362dc67f-4e85-4562-9dac-1b6b7f3ec4b5,ifconfig,tool,S0101
+tool--36dd807e-b5bc-4c3e-91ed-80682360148c,FRP,tool,S1144
+tool--38952eac-cb1b-4a71-bad2-ee8223a1c8fe,dsquery,tool,S0105
+tool--3a53b207-aba2-4a2b-9cdb-273d633669e7,PcShare,tool,S1050
+tool--3ffbdc1f-d2bf-41ab-91a2-c7b857e98079,RawDisk,tool,S0364
+tool--4664b683-f578-434f-919b-1c1aad2a1111,netstat,tool,S0104
+tool--4b57c098-f043-4da2-83ef-7588a6d426bc,PoshC2,tool,S0378
+tool--4f45dfeb-fe51-4df0-8db3-edf7dd0513fe,Fgdump,tool,S0120
+tool--4fa49fc0-9162-4bdb-a37e-7aa3dcb6d38b,xCmd,tool,S0123
+tool--5256c0f8-9108-4c92-8b09-482dfacdcd94,CSPY Downloader,tool,S0527
+tool--59096109-a1dd-463b-87e7-a8d110fe3a79,Rclone,tool,S1040
+tool--5a33468d-844d-4b1f-98c9-0e786c556b27,MimiPenguin,tool,S0179
+tool--5a63f900-5e7e-4928-a746-dd4558e1df71,netsh,tool,S0108
+tool--5fc81b43-62b5-41b1-9113-c79ae5f030c4,CARROTBALL,tool,S0465
+tool--64764dc6-a032-495f-8250-1e4c06bdc163,BITSAdmin,tool,S0190
+tool--65370d0b-3bd4-4653-8cf9-daf56f6be830,meek,tool,S0175
+tool--6a5947f3-1a36-4653-8734-526df3e1d28d,AsyncRAT,tool,S1087
+tool--6dbdc657-d8e0-4f2f-909b-7251b3e72c6d,ROADTools,tool,S0684
+tool--75d8b521-6b6a-42ff-8af3-d97e20ce12a5,Brute Ratel C4,tool,S1063
+tool--76f8a686-3157-481f-9af6-e8558883a8d6,TruffleHog,tool,S9009
+tool--79dd477a-8226-4b3d-ad15-28623675f221,Peirates,tool,S0683
+tool--7cd0bc75-055b-4098-a00e-83dc8beaff14,Remcos,tool,S0332
+tool--7fcbc4e8-1989-441f-9ac5-e7b6ff5806f1,Systeminfo,tool,S0096
+tool--80c815bb-b24a-4b9c-9d73-ff4c075a278d,Out1,tool,S0594
+tool--842976c7-f9c8-41b2-8371-41dc64fbe261,ConnectWise,tool,S0591
+tool--8c6e9947-f7b1-4bd3-9d5d-cc7d39934989,attrib,tool,S1176
+tool--8f8cd191-902c-4e83-bf20-b57c8c4640e9,Imminent Monitor,tool,S0434
+tool--90ac9266-68ce-46f2-b24f-5eb3b2a8ea38,Ruler,tool,S0358
+tool--90ec2b22-7061-4469-b539-0989ec4f96c2,Forfiles,tool,S0193
+tool--96fd6cc4-a693-4118-83ec-619e5352d07d,Winexe,tool,S0191
+tool--975737f1-b10d-476f-8bda-3ec26ea57172,MCMD,tool,S0500
+tool--981acc4c-2ede-4b56-be6e-fa1a75f37acf,Nltest,tool,S0359
+tool--999c4e6e-b8dc-4b4f-8d6e-1b829f29997e,MailSniper,tool,S0413
+tool--9a2640c2-9f43-46fe-b13f-bde881e55555,sqlmap,tool,S0225
+tool--9de2308e-7bed-43a3-8e58-f194b3586700,pwdump,tool,S0006
+tool--a1dd2dbd-1550-44bf-abcc-1a4c52e97719,Responder,tool,S0174
+tool--a52edc76-328d-4596-85e7-d56ef5a9eb69,Pass-The-Hash Toolkit,tool,S0122
+tool--a7b5df47-73bb-4d47-b701-869f185633a6,Donut,tool,S0695
+tool--afc079f3-c0ea-4096-b75d-3f05338b7f60,Mimikatz,tool,S0002
+tool--b07c2c47-fefb-4d7c-a69e-6a3296171f54,gsecdump,tool,S0008
+tool--b1595ddd-a783-482a-90e1-8afc8d48467e,IronNetInjector,tool,S0581
+tool--b35068ec-107a-4266-bda8-eb7036267aea,nbtstat,tool,S0102
+tool--b52d6583-14a2-4ddc-8527-87fd2142558f,Invoke-PSImage,tool,S0231
+tool--b63970b7-ddfb-4aee-97b1-80d335e033a8,NBTscan,tool,S0590
+tool--b76b2d94-60e4-4107-a903-4a3a7622fb3b,LaZagne,tool,S0349
+tool--b77b563c-34bb-4fb8-86a3-3694338f7b47,Ping,tool,S0097
+tool--bba595da-b73a-4354-aa6c-224d4de7cb4e,cmd,tool,S0106
+tool--c11ac61d-50f4-444f-85d8-6f006067f0de,route,tool,S0103
+tool--c256da91-6dd5-40b2-beeb-ee3b22ab3d27,esentutl,tool,S0404
+tool--c4810609-7da6-48ec-8057-1b70a7814db0,CrackMapExec,tool,S0488
+tool--c8655260-9f4b-44e3-85e1-6538a5f6e4f4,Koadic,tool,S0250
+tool--c9703cd3-141c-43a0-a926-380082be5d04,schtasks,tool,S0111
+tool--c9cd7ec9-40b7-49db-80be-1399eddd9c52,Cachedump,tool,S0119
+tool--ca656c25-44f1-471b-9d9f-e2a3bbb84973,Expand,tool,S0361
+tool--cb69b20d-56d0-41ab-8440-4a4b251614d4,Pupy,tool,S0192
+tool--cde2d700-9ed1-46cf-9bce-07364fe8b24f,Reg,tool,S0075
+tool--cf23bf4a-e003-4116-bbae-1ea6c558d565,ftp,tool,S0095
+tool--d505fc8b-2e64-46eb-96d6-9ef7ffca5b66,Mythic,tool,S0699
+tool--d5e96a35-7b0b-4c6a-9533-d63ecbda563e,HTRAN,tool,S0040
+tool--d8d19e33-94fd-4aa3-b94a-08ee801a2153,SDelete,tool,S0195
+tool--da04ac30-27da-4959-a67d-450ce47d9470,QuasarRAT,tool,S0262
+tool--da66959d-9875-4fde-bfed-11111a55895e,cipher.exe,tool,S1205
+tool--e33267fe-099f-4af2-8730-63d49f8813b2,Rubeus,tool,S1071
+tool--ed7d0cb1-87a6-43b4-9f46-ef1bc56d6c68,Tor,tool,S0183
+tool--f59508a6-3615-47c3-b493-6676e1a39a87,AdFind,tool,S0552
+tool--f91162cc-1686-4ff8-8115-bf3f61a4cc7a,Wevtutil,tool,S0645
+tool--fbd727ea-c0dc-42a9-8448-9e12962d1ab5,Havij,tool,S0224
+tool--fcdb30de-5449-4777-a4f4-922e71f65932,Quick Assist,tool,S1209
+tool--ff6caf67-ea1f-4895-b80e-4bb0fc31c6db,PsExec,tool,S0029
+attack-pattern--0042a9f5-f053-4769-b3ef-9ad018dfa298,Extra Window Memory Injection,attack-pattern,T1055.011
+attack-pattern--005a06c6-14bf-4118-afa0-ebcd8aebb0c9,Scheduled Task,attack-pattern,T1053.005
+attack-pattern--005cc321-08ce-4d17-b1ea-cb5275926520,Socket Filters,attack-pattern,T1205.002
+attack-pattern--00f90846-cbd1-4fc5-9233-df5c2bf2a662,Archive via Utility,attack-pattern,T1560.001
+attack-pattern--01327cde-66c4-4123-bf34-5f258d59457b,VNC,attack-pattern,T1021.005
+attack-pattern--01a5a209-b94c-450b-b7f9-946497d91055,Windows Management Instrumentation,attack-pattern,T1047
+attack-pattern--0259baeb-9f63-4c69-bf10-eb038c390688,Screen Capture,attack-pattern,T1113
+attack-pattern--02c5abff-30bf-4703-ab92-1f6072fae939,Fileless Storage,attack-pattern,T1027.011
+attack-pattern--03259939-0b57-482f-8eb5-87c0e0d54334,Boot or Logon Initialization Scripts,attack-pattern,T1037
+attack-pattern--035bb001-ab69-4a0b-9f6c-2de8b09e1b9d,Adversary-in-the-Middle,attack-pattern,T1557
+attack-pattern--03d7999c-1f4c-42cc-8373-e7690d318104,System Owner/User Discovery,attack-pattern,T1033
+attack-pattern--0458aab9-ad42-4eac-9e22-706a95bafee2,Acquire Infrastructure,attack-pattern,T1583
+attack-pattern--045d0922-2310-4e60-b5e4-3302302cb3c5,Rundll32,attack-pattern,T1218.011
+attack-pattern--0470e792-32f8-46b0-a351-652bc35e9336,Container and Resource Discovery,attack-pattern,T1613
+attack-pattern--04fd5427-79c7-44ea-ae13-11b24778ff1c,Standard Encoding,attack-pattern,T1132.001
+attack-pattern--0533ab23-3f7d-463f-9bd8-634d27e4dee1,Embedded Payloads,attack-pattern,T1027.009
+attack-pattern--06c00069-771a-4d57-8ef5-d3718c1a8771,Pluggable Authentication Modules,attack-pattern,T1556.003
+attack-pattern--09312b1a-c3c6-4b45-9844-3ccc78e5d82f,Gather Victim Host Information,attack-pattern,T1592
+attack-pattern--09a60ea3-a8d1-4ae5-976e-5783248b72a4,Keylogging,attack-pattern,T1056.001
+attack-pattern--09b008a9-b4eb-462a-a751-a0eb58050cd9,File/Path Exclusions,attack-pattern,T1564.012
+attack-pattern--09b130a2-a77e-4af0-a361-f46f9aad1345,Linux and Mac Permissions,attack-pattern,T1222.002
+attack-pattern--09c4c11e-4fa1-4f8c-8dad-3cf8e69ad119,Password Guessing,attack-pattern,T1110.001
+attack-pattern--09cd431f-eaf4-4d2a-acaf-2a7acfe7ed58,PubPrn,attack-pattern,T1216.001
+attack-pattern--0a241b6c-7bb2-48f9-98f7-128145b4d27f,Purchase Technical Data,attack-pattern,T1597.002
+attack-pattern--0a3ead4e-6d47-4ccb-854c-a6a4f9d96b22,OS Credential Dumping,attack-pattern,T1003
+attack-pattern--0a5231ec-41af-4a35-83d0-6bdf11f28c65,Shared Modules,attack-pattern,T1129
+attack-pattern--0af0ca99-357d-4ba1-805f-674fdfb7bef9,Disk Structure Wipe,attack-pattern,T1561.002
+attack-pattern--0c2d00da-7742-49e7-9928-4514e5075d32,Path Interception by PATH Environment Variable,attack-pattern,T1574.007
+attack-pattern--0c4b4fda-9062-47da-98b9-ceae2dcf052a,Sharepoint,attack-pattern,T1213.002
+attack-pattern--0c8ab3eb-df48-4b9c-ace7-beacaac81cc5,Direct Volume Access,attack-pattern,T1006
+attack-pattern--0cc222f5-c3ff-48e6-9f52-3314baf9d37e,Artificial Intelligence,attack-pattern,T1588.007
+attack-pattern--0cf55441-b176-4332-89e7-2c4c7799d0ff,Email Hiding Rules,attack-pattern,T1564.008
+attack-pattern--0cfe31a7-81fc-472c-bc45-e2808d1066a3,External Defacement,attack-pattern,T1491.002
+attack-pattern--0d91b3c0-5e50-47c3-949a-2a796f04d144,Encrypted/Encoded File,attack-pattern,T1027.013
+attack-pattern--0dda99f0-4701-48ca-9774-8504922e92d3,IP Addresses,attack-pattern,T1590.005
+attack-pattern--0f20e3cb-245b-4a61-8a91-2d93f7cb0e9b,Rootkit,attack-pattern,T1014
+attack-pattern--0f2c410d-d740-4ed9-abb1-b8f4a7faf6c3,PowerShell Profile,attack-pattern,T1546.013
+attack-pattern--0f4a0c76-ab2d-4cb0-85d3-3f0efb8cba0d,JavaScript,attack-pattern,T1059.007
+attack-pattern--0ff4bd68-aebb-4039-9e00-9f92c705edf4,Modify or Spoof Tool UI,attack-pattern,T1685.003
+attack-pattern--1035cdf2-3e5f-446f-a7a7-e8f6d7925967,Audio Capture,attack-pattern,T1123
+attack-pattern--106c0cf6-bf73-4601-9aa8-0945c2715ec5,Create or Modify System Process,attack-pattern,T1543
+attack-pattern--10d51417-ee35-4589-b1ff-b6df1c334e8d,External Remote Services,attack-pattern,T1133
+attack-pattern--10ffac09-e42d-4f56-ab20-db94c67d76ff,Steal Web Session Cookie,attack-pattern,T1539
+attack-pattern--118f61a5-eb3e-4fb6-931f-2096647f4ecd,Domain Generation Algorithms,attack-pattern,T1568.002
+attack-pattern--11f29a39-0942-4d62-92b6-fe236cf3066e,Double File Extension,attack-pattern,T1036.007
+attack-pattern--120d5519-3098-4e1c-9191-2aa61232f073,Bypass User Account Control,attack-pattern,T1548.002
+attack-pattern--132d5b37-aac5-4378-a8dc-3127b18a73dc,Internet Connection Discovery,attack-pattern,T1016.001
+attack-pattern--1365fe3b-0f50-455d-b4da-266ce31c23b0,Sudo and Sudo Caching,attack-pattern,T1548.003
+attack-pattern--1411e6b8-80a6-4465-9909-54eaa9c67ce0,Disable or Modify Windows Event Log,attack-pattern,T1685.001
+attack-pattern--143122a8-fcda-4dd7-aded-5b9387d9c2d6,Query Public AI Services,attack-pattern,T1682
+attack-pattern--143c0cbb-a297-4142-9624-87ffc778980b,Archive via Custom Method,attack-pattern,T1560.003
+attack-pattern--149b477f-f364-4824-b1b5-aa1d56115869,Network Devices,attack-pattern,T1584.008
+attack-pattern--155207c0-7f53-4f13-a06b-0a9907ef5096,Malvertising,attack-pattern,T1583.008
+attack-pattern--15dbf668-795c-41e6-8219-f0447c0e64ce,Permission Groups Discovery,attack-pattern,T1069
+attack-pattern--1608f3e1-598a-42f4-a01a-2e252e81728f,Email Collection,attack-pattern,T1114
+attack-pattern--1644e709-12d2-41e5-a60f-3470991f5011,Security Account Manager,attack-pattern,T1003.002
+attack-pattern--16ab6452-c3c1-497c-a47d-206018ca1ada,System Firmware,attack-pattern,T1542.001
+attack-pattern--16cdd21f-da65-4e4f-bc04-dd7d198c7b26,Search Victim-Owned Websites,attack-pattern,T1594
+attack-pattern--16e94db9-b5b1-4cd0-b851-f38fbd0a70f2,Cloud Groups,attack-pattern,T1069.003
+attack-pattern--191cc6af-1bb2-4344-ab5f-28e496638720,Compromise Software Dependencies and Development Tools,attack-pattern,T1195.001
+attack-pattern--19401639-28d0-4c3c-adcc-bc2ba22f6421,Digital Certificates,attack-pattern,T1588.004
+attack-pattern--197ef1b9-e764-46c3-b96c-23f77985dc81,DNS Server,attack-pattern,T1583.002
+attack-pattern--1996eef1-ced3-4d7f-bf94-33298cabbf72,DNS,attack-pattern,T1071.004
+attack-pattern--19bf235b-8620-4997-b5b4-94e0659ed7c3,Cloud Instance Metadata API,attack-pattern,T1552.005
+attack-pattern--1a80d097-54df-41d8-9d33-34e755ec5e72,Securityd Memory,attack-pattern,T1555.002
+attack-pattern--1b20efbf-8063-4fc3-a07d-b575318a301b,Group Policy Discovery,attack-pattern,T1615
+attack-pattern--1b7b1806-7746-41a1-a35d-e48dae25ddba,Bootkit,attack-pattern,T1542.003
+attack-pattern--1b7ba276-eedc-4951-a762-0ceea2c030ec,Data from Removable Media,attack-pattern,T1025
+attack-pattern--1bae753e-8e52-4055-a66d-2ead90303ca9,Mavinject,attack-pattern,T1218.013
+attack-pattern--1c34f7aa-9341-4a48-bfab-af22e51aca6c,Local Data Staging,attack-pattern,T1074.001
+attack-pattern--1c4e5d32-1fe9-4116-9d9d-59e3925bd6a2,Match Legitimate Resource Name or Location,attack-pattern,T1036.005
+attack-pattern--1cec9319-743b-4840-bb65-431547bce82a,Digital Certificates,attack-pattern,T1587.003
+attack-pattern--1cfcb312-b8d7-47a4-b560-4b16cc677292,Stored Data Manipulation,attack-pattern,T1565.001
+attack-pattern--1d24cdee-9ea2-4189-b08e-af110bf2435d,Password Cracking,attack-pattern,T1110.002
+attack-pattern--1e9eb839-294b-48cc-b0d3-c45555a2a004,Local Email Collection,attack-pattern,T1114.001
+attack-pattern--1eaebf46-e361-4437-bc23-d5d65a3b92e3,Keychain,attack-pattern,T1555.001
+attack-pattern--1ecb2399-e8ba-4f6b-8ba7-5c27d49405cf,Boot or Logon Autostart Execution,attack-pattern,T1547
+attack-pattern--1ecfdab8-7d59-4c98-95d4-dc41970f57fc,LSA Secrets,attack-pattern,T1003.004
+attack-pattern--1f9c2bae-b441-4f66-a8af-b65946ee72f2,SAML Tokens,attack-pattern,T1606.002
+attack-pattern--208884f1-7b83-4473-ac22-4e1cf6c41471,Masquerade File Type,attack-pattern,T1036.008
+attack-pattern--20fb2507-d71c-455d-9b6d-6104461cf26b,Service Stop,attack-pattern,T1489
+attack-pattern--212306d8-efa4-44c9-8c2d-ed3d2e224aa0,Malware,attack-pattern,T1587.001
+attack-pattern--215d9700-5881-48b8-8265-6449dbb7195d,Device Driver Discovery,attack-pattern,T1652
+attack-pattern--21875073-b0ee-49e3-9077-1e2a885359af,Domain Account,attack-pattern,T1087.002
+attack-pattern--22522668-ddf6-470b-a027-9d6866679f67,Active Setup,attack-pattern,T1547.014
+attack-pattern--22905430-4901-4c2a-84f6-98243cb173f8,Hide Artifacts,attack-pattern,T1564
+attack-pattern--232a7e42-cd6e-4902-8fe9-2960f529dd4d,Dynamic Data Exchange,attack-pattern,T1559.002
+attack-pattern--232b7f21-adf9-4b42-b936-b9d6f7df856e,Malicious File,attack-pattern,T1204.002
+attack-pattern--23d69d00-80c4-42ff-9dac-dbd0459dad75,Disable or Modify Linux Audit System Log,attack-pattern,T1685.004
+attack-pattern--241f9ea8-f6ae-4f38-92f5-cef5b7e539dd,Publish/Subscribe Protocols,attack-pattern,T1071.005
+attack-pattern--246fd3c7-f5e3-466d-8787-4c13d9e3b61c,Taint Shared Content,attack-pattern,T1080
+attack-pattern--24769ab5-14bd-4f4e-a752-cfb185da53ee,Trust Modification,attack-pattern,T1484.002
+attack-pattern--248d3fe1-7fe1-4d71-91c7-8bb7ef35cad3,Databases,attack-pattern,T1213.006
+attack-pattern--24bfaeba-cb0d-4525-b3dc-507c77ecec41,Symmetric Cryptography,attack-pattern,T1573.001
+attack-pattern--25659dd6-ea12-45c4-97e6-381e3e4b593e,Local Account,attack-pattern,T1087.001
+attack-pattern--274770e0-2612-4ccf-a678-ef8e7bad365d,Social Media Accounts,attack-pattern,T1586.001
+attack-pattern--278716b1-61ce-4a74-8d17-891d0c494101,Browser Extensions,attack-pattern,T1176.001
+attack-pattern--291ede6c-1473-454c-b614-5ac5ea63c987,Windows Host Firewall,attack-pattern,T1686.003
+attack-pattern--2959d63f-73fd-46a1-abd2-109d7dcede32,Windows Service,attack-pattern,T1543.003
+attack-pattern--29ba5a15-3b7b-4732-b817-65ea8f6468e6,Fast Flux DNS,attack-pattern,T1568.001
+attack-pattern--29be378d-262d-4e99-b00d-852d573628e6,System Checks,attack-pattern,T1497.001
+attack-pattern--2acf44aa-542f-4366-b4eb-55ef5747759c,Cron,attack-pattern,T1053.003
+attack-pattern--2aed01ad-3df3-4410-a8cb-11ea4ded587c,Domain Groups,attack-pattern,T1069.002
+attack-pattern--2b5aa86b-a0df-4382-848d-30abea443327,Vulnerabilities,attack-pattern,T1588.006
+attack-pattern--2b742742-28c3-4e1b-bab7-8350d6300fa7,Spearphishing Link,attack-pattern,T1566.002
+attack-pattern--2bee5ffb-7a7a-4119-b1f2-158151b19ac0,Application or System Exploitation,attack-pattern,T1499.004
+attack-pattern--2c4d4e92-0ccf-4a97-b54c-86d662988a53,Office Application Startup,attack-pattern,T1137
+attack-pattern--2cd950a6-16c4-404a-aa01-044322395107,InstallUtil,attack-pattern,T1218.004
+attack-pattern--2d3f5b3c-54ca-4f4d-bb1f-849346d31230,Spearphishing Link,attack-pattern,T1598.003
+attack-pattern--2db31dcd-54da-405d-acef-b9129b816ed6,SSH,attack-pattern,T1021.004
+attack-pattern--2dbbdcd5-92cf-44c0-aea2-fe24783a6bc3,Additional Cloud Roles,attack-pattern,T1098.003
+attack-pattern--2de47683-f398-448f-b947-9abcc3e32fad,Print Processors,attack-pattern,T1547.012
+attack-pattern--2e34237d-8574-43f6-aace-ae2915de8597,Spearphishing Attachment,attack-pattern,T1566.001
+attack-pattern--2f41939b-54c3-41d6-8f8b-35f1ec18ed97,Stripped Payloads,attack-pattern,T1027.008
+attack-pattern--2f6b4ed7-fef1-44ba-bcb8-1b4beb610b64,Component Object Model,attack-pattern,T1559.001
+attack-pattern--2fee9321-3e71-4cf4-af24-d4d40d355b34,DLL,attack-pattern,T1574.001
+attack-pattern--30208d3e-0d6b-43c8-883e-44462a514619,Automated Collection,attack-pattern,T1119
+attack-pattern--30904c16-39f9-41c6-b01a-500eb8878442,Downgrade Attack,attack-pattern,T1689
+attack-pattern--30973a08-aed9-4edf-8604-9084ce1b5c4f,Clipboard Data,attack-pattern,T1115
+attack-pattern--3120b9fa-23b8-4500-ae73-09494f607b7d,Proc Filesystem,attack-pattern,T1003.007
+attack-pattern--31225cd3-cd46-4575-b287-c2c14011c074,Botnet,attack-pattern,T1583.005
+attack-pattern--315f51f0-6b03-4c1e-bfb2-84740afb8e21,Password Managers,attack-pattern,T1555.005
+attack-pattern--31a0a2ac-c67c-4a7e-b9ed-6a96477d4e8e,Gatekeeper Bypass,attack-pattern,T1553.001
+attack-pattern--31e5011f-090e-45be-9bb6-17a1c5e8219b,ESXi Administration Command,attack-pattern,T1675
+attack-pattern--31fe0ba2-62fd-4fd9-9293-4043d84f7fe9,Drive-by Target,attack-pattern,T1608.004
+attack-pattern--322bad5a-1c49-4d23-ab79-76d641794afa,System Service Discovery,attack-pattern,T1007
+attack-pattern--3257eb21-f9a7-4430-8de1-d8b6e288f529,Network Sniffing,attack-pattern,T1040
+attack-pattern--32901740-b42c-4fdd-bc02-345b5dc57082,Code Signing,attack-pattern,T1553.002
+attack-pattern--3298ce88-1628-43b1-87d9-0b5336b193d7,Data from Cloud Storage,attack-pattern,T1530
+attack-pattern--32ad5c86-2bcf-47d8-8fdc-d7f3d79a7490,Runtime Data Manipulation,attack-pattern,T1565.003
+attack-pattern--341e222a-a6e3-4f6f-b69c-831d792b1580,Credentials in Registry,attack-pattern,T1552.002
+attack-pattern--3489cfc5-640f-4bb3-a103-9137b97de79f,Network Share Discovery,attack-pattern,T1135
+attack-pattern--348f1eef-964b-4eb6-bb53-69b3dcb0c643,Peripheral Device Discovery,attack-pattern,T1120
+attack-pattern--34a80bc4-80f2-46e6-94ff-f3265a4b657c,Break Process Trees,attack-pattern,T1036.009
+attack-pattern--34ab90a3-05f6-4259-8f21-621081fdaba5,Network Topology,attack-pattern,T1590.004
+attack-pattern--34b3f738-bd64-40e5-a112-29b0542bc8bf,Code Signing Certificates,attack-pattern,T1587.002
+attack-pattern--34e793de-0274-4982-9c1a-246ed1c19dee,Windows Permissions,attack-pattern,T1222.001
+attack-pattern--34f1d81d-fe88-4f97-bd3b-a3164536255d,Add-ins,attack-pattern,T1137.006
+attack-pattern--34ff60a3-a3f8-42e4-bed0-af9a2cb563d7,Disable or Modify Cloud Log,attack-pattern,T1685.002
+attack-pattern--35187df2-31ed-43b6-a1f5-2f1d3d58d3f1,Transport Agent,attack-pattern,T1505.002
+attack-pattern--354a7f88-63fb-41b5-a801-ce3b377b36f1,System Information Discovery,attack-pattern,T1082
+attack-pattern--355be19c-ffc9-46d5-8d50-d6a036c675b6,Application Layer Protocol,attack-pattern,T1071
+attack-pattern--356662f7-e315-4759-86c9-6214e2a50ff8,AppDomainManager,attack-pattern,T1574.014
+attack-pattern--359b00ad-9425-420b-bba5-6de8d600cbc0,Remote Data Staging,attack-pattern,T1074.002
+attack-pattern--35dd844a-b219-4e2b-a6bb-efa9a75995a9,Scheduled Task/Job,attack-pattern,T1053
+attack-pattern--365be77f-fc0e-42ee-bac8-4faf806d9336,Msiexec,attack-pattern,T1218.007
+attack-pattern--3731fbcd-0e43-47ae-ae6c-d15e510f0d42,Password Filter DLL,attack-pattern,T1556.002
+attack-pattern--37b11151-1776-4f8f-b328-30939fbf2ceb,AppleScript,attack-pattern,T1059.002
+attack-pattern--391d824f-0ef1-47a0-b0ee-c59a75e27670,Native API,attack-pattern,T1106
+attack-pattern--394220d9-8efc-4252-9040-664f7b115be6,Ccache Files,attack-pattern,T1558.005
+attack-pattern--3975dbb5-0e1e-4f5b-bae1-cf2ab84b46dc,Clear Network Connection History and Configurations,attack-pattern,T1070.007
+attack-pattern--3986e7fd-a8e9-4ecb-bfc6-55920855912b,AS-REP Roasting,attack-pattern,T1558.004
+attack-pattern--39cc9f64-cf74-4a48-a4d8-fe98c54a02e0,Virtual Private Server,attack-pattern,T1584.003
+attack-pattern--3a32740a-11b0-4bcf-b0a9-3abd0f6d3cd5,AutoHotKey & AutoIT,attack-pattern,T1059.010
+attack-pattern--3aef9463-9a7a-43ba-8957-a867e07c1e6a,Clear Command History,attack-pattern,T1070.003
+attack-pattern--3b0e52ce-517a-4614-a523-1bd5deef6c5e,Indirect Command Execution,attack-pattern,T1202
+attack-pattern--3b744087-9945-4a6f-91e8-9dbceda417a4,Replication Through Removable Media,attack-pattern,T1091
+attack-pattern--3c4a2599-71ee-4405-ba1e-0e28414b4bc5,Data from Local System,attack-pattern,T1005
+attack-pattern--3ccef7ae-cb5e-48f6-8302-897105fbf55c,Deobfuscate/Decode Files or Information,attack-pattern,T1140
+attack-pattern--3d1b9d7e-3921-4d25-845a-7d9f15c0da44,Outlook Rules,attack-pattern,T1137.005
+attack-pattern--3d52e51e-f6db-4719-813c-48002a99f43a,Cloud Accounts,attack-pattern,T1586.003
+attack-pattern--3dc8c101-d4db-4f4d-8150-1b5a76ca5f1b,Email Accounts,attack-pattern,T1586.002
+attack-pattern--3e6831b2-bf4c-4ae6-b328-2e7c6633b291,Additional Local or Domain Groups,attack-pattern,T1098.007
+attack-pattern--3ee16395-03f0-4690-a32e-69ce9ada0f9e,Upload Malware,attack-pattern,T1608.001
+attack-pattern--3f18edba-28f4-4bb9-82c3-8aa60dcac5f7,Supply Chain Compromise,attack-pattern,T1195
+attack-pattern--3f886f2a-874f-4333-b794-aa6075009b1c,Exploit Public-Facing Application,attack-pattern,T1190
+attack-pattern--3fc01293-ef5e-41c6-86ce-61f10706b64a,Steal or Forge Kerberos Tickets,attack-pattern,T1558
+attack-pattern--3fc9b85a-2862-4363-a64d-d692e3ffbee0,Credentials from Password Stores,attack-pattern,T1555
+attack-pattern--40597f16-0963-4249-bf4c-ac93b7fb9807,Exfiltration Over Web Service,attack-pattern,T1567
+attack-pattern--4061e78c-1284-44b4-9116-73e4ac3912f7,Remote Access Tools,attack-pattern,T1219
+attack-pattern--40f5caa0-4cb7-4117-89fc-d421bb493df3,Domains,attack-pattern,T1583.001
+attack-pattern--41868330-6ee2-4d0f-b743-9f2294c3c9b6,Archive via Library,attack-pattern,T1560.002
+attack-pattern--41d9846c-f6af-4302-a654-24bba2729bc6,Thread Execution Hijacking,attack-pattern,T1055.003
+attack-pattern--42e8de7b-37b2-4258-905a-6897815e58e0,Masquerading,attack-pattern,T1036
+attack-pattern--42fe883a-21ea-4cfb-b94a-78b6476dcc83,Application Shimming,attack-pattern,T1546.011
+attack-pattern--435dfb86-2697-4867-85b5-2fef496c0517,Unsecured Credentials,attack-pattern,T1552
+attack-pattern--438c967d-3996-4870-bfc2-3954752a1927,Clear Mailbox Data,attack-pattern,T1070.008
+attack-pattern--43c9bc06-715b-42db-972f-52d25c09a20c,Content Injection,attack-pattern,T1659
+attack-pattern--43e7dc91-05b2-474c-b9ac-2ed4fe101f4d,Process Injection,attack-pattern,T1055
+attack-pattern--43f2776f-b4bd-4118-94b8-fee47e69676d,Exfiltration Over Webhook,attack-pattern,T1567.004
+attack-pattern--451a9977-d255-43c9-b431-66de80130c8c,Traffic Signaling,attack-pattern,T1205
+attack-pattern--457c7820-d331-465a-915e-42f85500ccc4,System Binary Proxy Execution,attack-pattern,T1218
+attack-pattern--47f2d673-ca62-47e9-929b-1b0be9657611,Timestomp,attack-pattern,T1070.006
+attack-pattern--48b836c6-e4ca-435a-82a3-29c03e5b492e,Evil Twin,attack-pattern,T1557.004
+attack-pattern--4933e63b-9b77-476e-ab29-761bc5b7d15a,Reflective Code Loading,attack-pattern,T1620
+attack-pattern--494ab9f0-36e0-4b06-b10d-57285b040a06,Wi-Fi Discovery,attack-pattern,T1016.002
+attack-pattern--49fca0d2-685d-41eb-8bd4-05451cc3a742,Mutual Exclusion,attack-pattern,T1480.002
+attack-pattern--4a2975db-414e-4c0c-bd92-775987514b4b,Ignore Process Interrupts,attack-pattern,T1564.011
+attack-pattern--4a5b7ade-8bb5-4853-84ed-23f262002665,Escape to Host,attack-pattern,T1611
+attack-pattern--4a6cfdae-1417-40c7-a84e-f59d21c58266,Backup Software Discovery,attack-pattern,T1518.002
+attack-pattern--4ab929c6-ee2d-4fb5-aab4-b14be2ed7179,Shortcut Modification,attack-pattern,T1547.009
+attack-pattern--4ae4f953-fe58-4cc8-a327-33257e30a830,Application Window Discovery,attack-pattern,T1010
+attack-pattern--4b46767d-4a61-4f30-995e-c19a75c2e536,Systemctl,attack-pattern,T1569.003
+attack-pattern--4bc31b94-045b-4752-8920-aebaebdb6470,Email Account,attack-pattern,T1087.003
+attack-pattern--4bed873f-0b7d-41d4-b93a-b6905d1f90b0,Time Based Checks,attack-pattern,T1497.003
+attack-pattern--4cbc6a62-9e34-4f94-8a19-5c1a11392a49,CMSTP,attack-pattern,T1218.003
+attack-pattern--4d2a5b3e-340d-4600-9123-309dd63c9bf8,SSH Hijacking,attack-pattern,T1563.001
+attack-pattern--4eeaf8a9-c86b-4954-a663-9555fb406466,Scheduled Transfer,attack-pattern,T1029
+attack-pattern--4f9ca633-15c5-463c-9724-bdcd54fde541,SMB/Windows Admin Shares,attack-pattern,T1021.002
+attack-pattern--4fe28b27-b13c-453e-a386-c2ef362a573b,Protocol Tunneling,attack-pattern,T1572
+attack-pattern--4ff5d6a8-c062-4c68-a778-36fc5edd564f,Control Panel,attack-pattern,T1218.002
+attack-pattern--506f6f49-7045-4156-9007-7474cb44ad6d,Upload Tool,attack-pattern,T1608.002
+attack-pattern--5095a853-299c-4876-abd7-ac0050fb5462,Security Support Provider,attack-pattern,T1547.005
+attack-pattern--514dc7b3-0b80-4382-80a9-2e2d294f5019,Overwrite Process Arguments,attack-pattern,T1036.011
+attack-pattern--51a14c76-dd3b-440b-9c20-2bf91d25a814,Use Alternate Authentication Material,attack-pattern,T1550
+attack-pattern--52759bf1-fe12-4052-ace6-c5b0cf7dd7fd,Network Device Configuration Dump,attack-pattern,T1602.002
+attack-pattern--5282dd9a-d26d-4e16-88b7-7c0f4553daf4,Gather Victim Identity Information,attack-pattern,T1589
+attack-pattern--53ac20cd-aca3-406e-9aa0-9fc7fdc60a5a,Archive Collected Data,attack-pattern,T1560
+attack-pattern--544b0346-29ad-41e1-a808-501bb4193f47,Browser Session Hijacking,attack-pattern,T1185
+attack-pattern--54a649ff-439a-41a4-9856-8d144a2551ba,Remote Services,attack-pattern,T1021
+attack-pattern--54b4c251-1f0e-4eba-ba6b-dbc7a6f6f06b,Mail Protocols,attack-pattern,T1071.003
+attack-pattern--54ca26f3-c172-4231-93e5-ccebcac2161f,Hybrid Identity,attack-pattern,T1556.007
+attack-pattern--5502c4e9-24ef-4d5f-8ee9-9e906c2f82c4,Vulnerability Scanning,attack-pattern,T1595.002
+attack-pattern--55bb4471-ff1f-43b4-88c1-c9384ec47abf,Cloud API,attack-pattern,T1059.009
+attack-pattern--55fc4df0-b42c-479a-b860-7a6761bcaad0,Search Open Technical Databases,attack-pattern,T1596
+attack-pattern--561ae9aa-c28a-4144-9eec-e7027a14c8c3,Electron Applications,attack-pattern,T1218.015
+attack-pattern--564998d8-ab3e-4123-93fb-eccaa6b9714a,Rogue Domain Controller,attack-pattern,T1207
+attack-pattern--565275d5-fcc3-4b66-b4e7-928e4cac6b8c,Code Signing Policy Modification,attack-pattern,T1553.006
+attack-pattern--56e0d8b8-3e25-49dd-9050-3aa252f5aa92,Deploy Container,attack-pattern,T1610
+attack-pattern--57340c81-c025-4189-8fa0-fc7ede51bae4,Modify Registry,attack-pattern,T1112
+attack-pattern--573ad264-1371-4ae0-8482-d2673b719dba,Launch Daemon,attack-pattern,T1543.004
+attack-pattern--57a3d31a-d04f-4663-b2da-7df8ec3f8c9d,Cloud Infrastructure Discovery,attack-pattern,T1580
+attack-pattern--58a3e6aa-4453-4cc8-a51f-4befe80b31a8,Credentials from Web Browsers,attack-pattern,T1555.003
+attack-pattern--58af3705-8740-4c68-9329-ec015a7013c2,Path Interception by Search Order Hijacking,attack-pattern,T1574.008
+attack-pattern--5bfccc3f-2326-4112-86cc-c1ece9d8a2b5,Binary Padding,attack-pattern,T1027.001
+attack-pattern--5d0d3609-d06d-49e1-b9c9-b544e0c618cb,Web Shell,attack-pattern,T1505.003
+attack-pattern--5d2be8b9-d24c-4e98-83bf-2f5f79477163,Group Policy Modification,attack-pattern,T1484.001
+attack-pattern--5e29d64d-2b14-4f92-875e-4c9c498e213c,Clear Linux or Mac System Logs,attack-pattern,T1685.006
+attack-pattern--5e4a2073-9643-44cb-a0b5-e7f4048446c7,Browser Information Discovery,attack-pattern,T1217
+attack-pattern--60b508a1-6a5e-46b1-821a-9f7b78752abf,Private Keys,attack-pattern,T1552.004
+attack-pattern--60c4b628-4807-4b0b-bbf5-fdac8643c337,Server,attack-pattern,T1583.004
+attack-pattern--60d0c01d-e2bf-49dd-a453-f8a9c9fa6f65,Windows Remote Management,attack-pattern,T1021.006
+attack-pattern--613d08bc-e8f4-4791-80b0-c8b974340dfd,Exfiltration Over Bluetooth,attack-pattern,T1011.001
+attack-pattern--6151cbea-819b-455a-9fa6-99a1cc58797d,Default Accounts,attack-pattern,T1078.001
+attack-pattern--633a100c-b2c9-41bf-9be5-905c1b16c825,Dynamic Linker Hijacking,attack-pattern,T1574.006
+attack-pattern--635cbe30-392d-4e27-978e-66774357c762,Local Account,attack-pattern,T1136.001
+attack-pattern--63b24abc-5702-4745-b1e4-ac70b20a43f2,Search Threat Vendor Data,attack-pattern,T1681
+attack-pattern--63e3d25c-d57d-407d-8e6a-2cecd71f90be,Input Injection,attack-pattern,T1674
+attack-pattern--64196062-5210-42c3-9a02-563a0d1797ef,Communication Through Removable Media,attack-pattern,T1092
+attack-pattern--65013dd2-bc61-43e3-afb5-a14c4fa7437a,Email Accounts,attack-pattern,T1585.002
+attack-pattern--650c784b-7504-4df7-ab2c-4ea882384d1e,Name Resolution Poisoning and SMB Relay,attack-pattern,T1557.001
+attack-pattern--65917ae0-b854-4139-83fe-bf2441cf0196,File and Directory Permissions Modification,attack-pattern,T1222
+attack-pattern--65f2d882-3f41-4d48-8a06-29af77ec9f90,LSASS Memory,attack-pattern,T1003.001
+attack-pattern--66b34be7-6915-4b83-8d5a-b0f0592b5e41,IDE Extensions,attack-pattern,T1176.002
+attack-pattern--671cd17f-a765-48fd-adc4-dad1941b1ae3,Junk Code Insertion,attack-pattern,T1027.016
+attack-pattern--67720091-eee3-4d2d-ae16-8264567f6f5b,Abuse Elevation Control Mechanism,attack-pattern,T1548
+attack-pattern--677569f9-a8b0-459e-ab24-7f18091fa7bf,Create Process with Token,attack-pattern,T1134.002
+attack-pattern--6831414d-bb70-42b7-8030-d4e06b2660c9,Setuid and Setgid,attack-pattern,T1548.001
+attack-pattern--6836813e-8ec8-4375-b459-abb388cb1a35,Winlogon Helper DLL,attack-pattern,T1547.004
+attack-pattern--68a0c5ed-bee2-4513-830d-5b0d650139bd,Distributed Component Object Model,attack-pattern,T1021.003
+attack-pattern--692074ae-bb62-4a5e-a735-02cb6bde458c,Password Spraying,attack-pattern,T1110.003
+attack-pattern--69b8fd78-40e8-4600-ae4d-662c9d7afdb3,External Proxy,attack-pattern,T1090.002
+attack-pattern--69e5226d-05dc-4f15-95d7-44f5ed78d06e,Web Portal Capture,attack-pattern,T1056.003
+attack-pattern--69f897fd-12a9-4c89-ad6a-46d2f3c38262,Email Addresses,attack-pattern,T1589.002
+attack-pattern--6a5d222a-a7e0-4656-b110-782c33098289,Spearphishing Voice,attack-pattern,T1598.004
+attack-pattern--6a6f9892-c46a-46db-b331-c09a99200fcf,Written Content,attack-pattern,T1683.001
+attack-pattern--6add2ab5-2711-4e9d-87c8-7a0be8531530,Cached Domain Credentials,attack-pattern,T1003.005
+attack-pattern--6b57dc31-b814-4a03-8706-28bc20d739c4,SSH Authorized Keys,attack-pattern,T1098.004
+attack-pattern--6bc7f9aa-b91f-4b23-84b8-5e756eba68eb,Virtual Machine Discovery,attack-pattern,T1673
+attack-pattern--6c2957f9-502a-478c-b1dd-d626c0659413,Network Security Appliances,attack-pattern,T1590.006
+attack-pattern--6d4a7fb3-5a24-42be-ae61-6728a2b581f6,Image File Execution Options Injection,attack-pattern,T1546.012
+attack-pattern--6e3bd510-6b33-41a4-af80-2d80f3ee0071,Odbcconf,attack-pattern,T1218.008
+attack-pattern--6e561441-8431-4773-a9b8-ccf28ef6a968,Search Engines,attack-pattern,T1593.002
+attack-pattern--6ee2dc99-91ad-4534-a7d8-a649358c331f,Business Relationships,attack-pattern,T1591.002
+attack-pattern--6faf650d-bf31-4eb4-802d-1000cf38efaf,Video Capture,attack-pattern,T1125
+attack-pattern--7007935a-a8a7-4c0b-bd98-4e85be8ed197,Process Doppelgänging,attack-pattern,T1055.013
+attack-pattern--707399d6-ab3e-4963-9315-d9d3818cd6a0,System Network Configuration Discovery,attack-pattern,T1016
+attack-pattern--70857657-bd0b-4695-ad3e-b13f92cac1b4,Delete Cloud Instance,attack-pattern,T1578.003
+attack-pattern--70910fbd-58dc-4c1c-8c48-814d11fcd022,Code Repositories,attack-pattern,T1593.003
+attack-pattern--70d81154-b187-45f9-8ec5-295d01255979,Executable Installer File Permissions Weakness,attack-pattern,T1574.005
+attack-pattern--70e52b04-2a0c-4cea-9d18-7149f1df9dc5,Accessibility Features,attack-pattern,T1546.008
+attack-pattern--72b74d71-8169-42aa-92e0-e7b04b9f5a08,Account Discovery,attack-pattern,T1087
+attack-pattern--731f4f55-b6d0-41d1-a7a9-072a66389aea,Proxy,attack-pattern,T1090
+attack-pattern--7385dfaf-6886-4229-9ecd-6fd678040830,Command and Scripting Interpreter,attack-pattern,T1059
+attack-pattern--73b24a10-6bf4-4af1-a81e-67b8bcb6c4e6,Malicious Library,attack-pattern,T1204.005
+attack-pattern--75b9a4d2-d4e2-4ca1-9aab-1badd9e05fd0,Clear Windows Event Logs,attack-pattern,T1685.005
+attack-pattern--7610cada-1499-41a4-b3dd-46467b68d177,Domain Account,attack-pattern,T1136.002
+attack-pattern--76551c52-b111-4884-bc47-ff3e728f0156,Employee Names,attack-pattern,T1589.003
+attack-pattern--7655ac3b-dfde-49c5-a967-242856174434,Poisoned Pipeline Execution,attack-pattern,T1677
+attack-pattern--767dbf9e-df3f-45cb-8998-4903ab5f80c0,Domain Trust Discovery,attack-pattern,T1482
+attack-pattern--768dce68-8d0d-477a-b01d-0eea98b963a1,Golden Ticket,attack-pattern,T1558.001
+attack-pattern--774a3188-6ba9-4dc4-879d-d54ee48a5ce9,Automated Exfiltration,attack-pattern,T1020
+attack-pattern--774ad5bb-2366-4c13-a8a9-65e50b292e7c,Client Configurations,attack-pattern,T1592.004
+attack-pattern--77e29a47-e263-4f11-8692-e5012f44dbac,IDE Tunneling,attack-pattern,T1219.001
+attack-pattern--77eae145-55db-4519-8ae5-77b0c7215d69,Right-to-Left Override,attack-pattern,T1036.002
+attack-pattern--7807d3a4-a885-4639-a786-c1ed41484970,Malware,attack-pattern,T1588.001
+attack-pattern--791481f8-e96a-41be-b089-a088763083d4,Component Firmware,attack-pattern,T1542.002
+attack-pattern--799ace7f-e227-4411-baa0-8868704f2a69,Indicator Removal,attack-pattern,T1070
+attack-pattern--79a47ad0-fc3b-4821-9f01-a026b1ddba21,Office Template Macros,attack-pattern,T1137.001
+attack-pattern--79da0971-3147-4af6-a4f5-e8cd447cd795,Virtual Private Server,attack-pattern,T1583.003
+attack-pattern--7ad38ef1-381a-406d-872a-38b136eb5ecc,Confluence,attack-pattern,T1213.001
+attack-pattern--7b211ac6-c815-4189-93a9-ab415deca926,Pass the Ticket,attack-pattern,T1550.003
+attack-pattern--7b50a1d3-4ca7-45d1-989d-a6503f04bfe1,Container Administration Command,attack-pattern,T1609
+attack-pattern--7bc57495-ea59-4380-be31-a64af124ef18,File and Directory Discovery,attack-pattern,T1083
+attack-pattern--7bd9c723-2f78-4309-82c5-47cad406572b,Dynamic Resolution,attack-pattern,T1568
+attack-pattern--7bdca9d5-d500-4d7d-8c52-5fd47baf4c0c,Masquerade Task or Service,attack-pattern,T1036.004
+attack-pattern--7c0f17c9-1af6-4628-9cbd-9e45482dd605,Asynchronous Procedure Call,attack-pattern,T1055.004
+attack-pattern--7d20fff9-8751-404e-badd-ccd71bda0236,Plist File Modification,attack-pattern,T1647
+attack-pattern--7d57b371-10c2-45e5-b3cc-83a8fb380e4c,AppCert DLLs,attack-pattern,T1546.009
+attack-pattern--7d77a07d-02fe-4e88-8bd9-e9c008c01bf0,Email Forwarding Rule,attack-pattern,T1114.003
+attack-pattern--7dd95ff6-712e-4056-9626-312ea4ab4c5e,Data Staged,attack-pattern,T1074
+attack-pattern--7de1f7ac-5d0c-4c9c-8873-627202205331,Steal or Forge Authentication Certificates,attack-pattern,T1649
+attack-pattern--7decb26c-715c-40cf-b7e0-026f7d7cc215,Device Registration,attack-pattern,T1098.005
+attack-pattern--7e150503-88e7-4861-866b-ff1ac82c4475,System Network Connections Discovery,attack-pattern,T1049
+attack-pattern--7e7c2fba-7cca-486c-9582-4c1bb2851961,Mark-of-the-Web Bypass,attack-pattern,T1553.005
+attack-pattern--806a49c4-970d-43f9-9acc-ac0ee11e6662,Portable Executable Injection,attack-pattern,T1055.002
+attack-pattern--808e6329-ca91-4b87-ac2d-8eadc5f8f327,Verclsid,attack-pattern,T1218.012
+attack-pattern--810aa4ad-61c9-49cb-993f-daa06199421d,Launchctl,attack-pattern,T1569.001
+attack-pattern--810d8072-afb6-4a56-9ee7-86379ac4a6f3,Botnet,attack-pattern,T1584.005
+attack-pattern--818302b2-d640-477b-bf88-873120ce85c4,Network Device CLI,attack-pattern,T1059.008
+attack-pattern--8187bd2a-866f-4457-9009-86b0ddedffa3,Shell History,attack-pattern,T1552.003
+attack-pattern--82caa33e-d11a-433a-94ea-9b5a5fbef81d,Virtualization/Sandbox Evasion,attack-pattern,T1497
+attack-pattern--830c9528-df21-472c-8c14-a036bf17d665,Web Service,attack-pattern,T1102
+attack-pattern--837f9164-50af-4ac0-8219-379d8a74cefc,Credentials In Files,attack-pattern,T1552.001
+attack-pattern--83a766f8-1501-4b3a-a2de-2e2849e8dfc1,DNS Calculation,attack-pattern,T1568.003
+attack-pattern--840a987a-99bd-4a80-a5c9-0cb2baa6cade,Mshta,attack-pattern,T1218.005
+attack-pattern--84601337-6a55-4ad7-9c35-79e0d1ea2ab3,Login Items,attack-pattern,T1547.015
+attack-pattern--84771bc3-f6a0-403e-b144-01af70e5fda0,Stage Capabilities,attack-pattern,T1608
+attack-pattern--84ae8255-b4f4-4237-b5c5-e717405a9701,Link Target,attack-pattern,T1608.005
+attack-pattern--84e02621-8fdf-470f-bd58-993bb6a89d91,Multi-Stage Channels,attack-pattern,T1104
+attack-pattern--851e071f-208d-4c79-adc6-5974c85c78f3,Financial Theft,attack-pattern,T1657
+attack-pattern--853c4192-4311-43e1-bfbb-b11b14911852,Execution Guardrails,attack-pattern,T1480
+attack-pattern--8565825b-21c8-4518-b75e-cbc4c717a156,Cloud Storage Object Discovery,attack-pattern,T1619
+attack-pattern--866d0d6d-02c6-42bd-aa2f-02907fdc0969,Log Enumeration,attack-pattern,T1654
+attack-pattern--86850eff-2729-40c3-b85e-c4af26da4a2d,Token Impersonation/Theft,attack-pattern,T1134.001
+attack-pattern--86a96bf6-cf8b-411c-aaeb-8959944d64f7,Exfiltration to Code Repository,attack-pattern,T1567.001
+attack-pattern--8861073d-d1b8-4941-82ce-dce621d398f0,Cloud Services,attack-pattern,T1021.007
+attack-pattern--8868cb5b-d575-4a60-acb2-07d37389a2fd,Port Knocking,attack-pattern,T1205.001
+attack-pattern--887274fc-2d63-4bdc-82f3-fae56d1d5fdc,LNK Icon Smuggling,attack-pattern,T1027.012
+attack-pattern--88d31120-5bc7-4ce3-a9c0-7cf147be8e54,Web Services,attack-pattern,T1583.006
+attack-pattern--890c9858-598c-401d-a4d5-c67ebcdd703a,Steal Application Access Token,attack-pattern,T1528
+attack-pattern--8982a661-d84c-48c0-b4ec-1db29c6cf3bc,Spearphishing Attachment,attack-pattern,T1598.002
+attack-pattern--8a2f40cf-8325-47f9-96e4-b1ca4c7389bd,Additional Cloud Credentials,attack-pattern,T1098.001
+attack-pattern--8c32eb4d-805f-4fc5-bf60-c4d476c131b5,User Execution,attack-pattern,T1204
+attack-pattern--8c41090b-aa47-4331-986b-8c9a51a91103,Internal Defacement,attack-pattern,T1491.001
+attack-pattern--8c4aef43-48d5-49aa-b2af-c0cd58d30c3d,Hidden Users,attack-pattern,T1564.002
+attack-pattern--8cdeb020-e31e-4f88-a582-f53dcfbda819,Make and Impersonate Token,attack-pattern,T1134.003
+attack-pattern--8d7bd4f5-3a89-4453-9c82-2c8894d5655e,Group Policy Preferences,attack-pattern,T1552.006
+attack-pattern--8e350c1d-ac79-4b5c-bd4e-7476d7e84ec5,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,attack-pattern,T1048.002
+attack-pattern--8f104855-e5b7-4077-b1f5-bc3103b41abe,Cloud Account,attack-pattern,T1087.004
+attack-pattern--8f452cb4-cbf4-4522-8b11-448787be95c4,Audio-Visual Content,attack-pattern,T1683.002
+attack-pattern--8f4a33ec-8b1f-4b80-a2f6-642b2e479580,Process Discovery,attack-pattern,T1057
+attack-pattern--910906dd-8c0a-475a-9cc1-5e029e2fad58,Windows Management Instrumentation Event Subscription,attack-pattern,T1546.003
+attack-pattern--91541e7e-b969-40c6-bbd8-1b5352ec2938,User Activity Based Checks,attack-pattern,T1497.002
+attack-pattern--926d8cfd-1d0d-4da2-ab49-3ca10ec3f3b5,Cloud Accounts,attack-pattern,T1585.003
+attack-pattern--92a78814-b191-47ca-909c-1ccfe3777414,Software Deployment Tools,attack-pattern,T1072
+attack-pattern--92d7da27-2d91-488e-a00c-059dc162766d,Exfiltration Over C2 Channel,attack-pattern,T1041
+attack-pattern--93591901-3172-4e94-abf8-6034ab26f44a,Parent PID Spoofing,attack-pattern,T1134.004
+attack-pattern--937e4772-8441-4e4a-8bf0-8d447d667e23,Gather Victim Org Information,attack-pattern,T1591
+attack-pattern--954a1639-f2d6-407d-aef3-4917622ca493,Multi-Factor Authentication Request Generation,attack-pattern,T1621
+attack-pattern--960c3c86-1480-4d72-b4e0-8c242e84a5c5,Compromise Host Software Binary,attack-pattern,T1554
+attack-pattern--9664ad0e-789e-40ac-82e2-d7b17fbe8fb3,Chat Messages,attack-pattern,T1552.008
+attack-pattern--970a3432-3237-47ad-bcca-7d8cbb217736,PowerShell,attack-pattern,T1059.001
+attack-pattern--98034fef-d9fb-4667-8dc4-2eab6231724c,Change Default File Association,attack-pattern,T1546.001
+attack-pattern--9a60a291-8960-4387-8a4a-2ab5c18bb50b,File Transfer Protocols,attack-pattern,T1071.002
+attack-pattern--9b00925a-7c4b-4e53-bfc8-9a6a806fde03,Selective Exclusion,attack-pattern,T1679
+attack-pattern--9c306d8d-cde7-4b4c-b6e8-d0bb16caca36,Exploitation for Credential Access,attack-pattern,T1212
+attack-pattern--9c99724c-a483-4d60-ad9d-7f004e42e8e8,One-Way Communication,attack-pattern,T1102.003
+attack-pattern--9d48cab2-7929-4812-ad22-f536665f0109,Gather Victim Network Information,attack-pattern,T1590
+attack-pattern--9db0cf3a-a3c9-4012-8268-123b9db6fd82,Exploitation of Remote Services,attack-pattern,T1210
+attack-pattern--9e7452df-5144-4b6e-b04a-b66dd4016747,Internal Spearphishing,attack-pattern,T1534
+attack-pattern--9e8b28c9-35fe-48ac-a14d-e6cc032dcbcd,Services File Permissions Weakness,attack-pattern,T1574.010
+attack-pattern--9efb1ea7-c37b-4595-9640-b7680cd84279,Registry Run Keys / Startup Folder,attack-pattern,T1547.001
+attack-pattern--9fa07bef-9c81-421e-a8e5-ad4366c5a925,Trusted Relationship,attack-pattern,T1199
+attack-pattern--a009cb25-4801-4116-9105-80a91cf15c1b,Cloud Account,attack-pattern,T1136.003
+attack-pattern--a01bf75f-00b2-4568-a58f-565ff9bf202b,Local Groups,attack-pattern,T1069.001
+attack-pattern--a0e6614a-7740-4b24-bd65-f1bde09fc365,Search Open Websites/Domains,attack-pattern,T1593
+attack-pattern--a10641f4-87b4-45a3-a906-92a149cb2c27,Account Manipulation,attack-pattern,T1098
+attack-pattern--a19e86f8-1c0a-4fea-8407-23b73d615776,Exfiltration Over Alternative Protocol,attack-pattern,T1048
+attack-pattern--a1b52199-c8c5-438a-9ded-656f1d0888c6,Kernel Modules and Extensions,attack-pattern,T1547.006
+attack-pattern--a1df809c-7d0e-459f-8fe5-25474bab770b,Delay Execution,attack-pattern,T1678
+attack-pattern--a2029942-0a85-4947-b23c-ca434698171d,GUI Input Capture,attack-pattern,T1056.002
+attack-pattern--a29aa77c-a88d-4f19-bab9-7751941b2e2d,Network Device Firewall,attack-pattern,T1686.002
+attack-pattern--a2fdce72-04b2-409a-ac10-cc1695f4fce0,Tool,attack-pattern,T1588.002
+attack-pattern--a3e1e6c5-9c74-4fc0-a16c-a9d228c17829,Exfiltration over USB,attack-pattern,T1052.001
+attack-pattern--a4657bc9-d22f-47d2-a7b7-dd6ec33f3dde,KernelCallbackTable,attack-pattern,T1574.013
+attack-pattern--a51eb150-93b1-484b-a503-e51453b127a4,Search Closed Sources,attack-pattern,T1597
+attack-pattern--a62a8db3-f23a-4d8f-afd6-9dbc77e7813b,Phishing,attack-pattern,T1566
+attack-pattern--a6937325-9321-4e2e-bb2b-3ed2d40b2a9d,Compiled HTML File,attack-pattern,T1218.001
+attack-pattern--a718a0c8-5768-41a1-9958-a1cc3f995e99,Compute Hijacking,attack-pattern,T1496.001
+attack-pattern--a750a9f6-0bde-4bb3-9aae-1e2786e9780c,Network Share Connection Removal,attack-pattern,T1070.005
+attack-pattern--a782ebe2-daba-42c7-bc82-e8e9d923162d,Multi-hop Proxy,attack-pattern,T1090.003
+attack-pattern--a93494bb-4b80-4ea1-8695-3236a49916fd,Brute Force,attack-pattern,T1110
+attack-pattern--a9d4b653-6915-42af-98b2-5758c4ceee56,Unix Shell,attack-pattern,T1059.004
+attack-pattern--a9e2cea0-c805-4bf8-9e31-f5f0513a3634,Outlook Forms,attack-pattern,T1137.003
+attack-pattern--ac9e6b22-11bf-45d7-9181-c1cb08360931,Data Manipulation,attack-pattern,T1565
+attack-pattern--acd0ba37-7ba9-4cc5-ac61-796586cd856d,Inter-Process Communication,attack-pattern,T1559
+attack-pattern--ad255bfe-a9e6-4b52-a258-8d3462abe842,Data Obfuscation,attack-pattern,T1001
+attack-pattern--ae676644-d2d2-41b7-af7e-9bed1b55898c,Data from Network Shared Drive,attack-pattern,T1039
+attack-pattern--ae797531-3219-49a4-bccf-324ad7a4c7b2,Web Services,attack-pattern,T1584.006
+attack-pattern--ae7f3575-0a5e-427e-991b-fe03ad44c754,Modify System Image,attack-pattern,T1601
+attack-pattern--aedfca76-3b30-4866-b2aa-0f1d7fd1e4b6,Hijack Execution Flow,attack-pattern,T1574
+attack-pattern--afac5dbc-4383-4fb6-9ba6-45b25d49e530,Browser Fingerprint,attack-pattern,T1036.012
+attack-pattern--afddee82-3385-4682-ad90-eeced33f2d07,Lua,attack-pattern,T1059.011
+attack-pattern--b0533c6e-8fea-4788-874f-b799cacc4b92,Indicator Removal from Tools,attack-pattern,T1027.005
+attack-pattern--b0c74ef9-c61e-4986-88cb-78da98a355ec,Malicious Image,attack-pattern,T1204.003
+attack-pattern--b17a1a56-e99c-403c-8948-561df0cffe81,Valid Accounts,attack-pattern,T1078
+attack-pattern--b18eae87-b469-4e14-b454-b171b416bc18,Non-Standard Port,attack-pattern,T1571
+attack-pattern--b1ccd744-3f78-4a0e-9bb2-2002057f7928,Social Media Accounts,attack-pattern,T1585.001
+attack-pattern--b200542e-e877-4395-875b-cf1a44537ca4,Process Hollowing,attack-pattern,T1055.012
+attack-pattern--b21c3b2d-02e6-45b1-980b-e69051040839,Exploitation for Privilege Escalation,attack-pattern,T1068
+attack-pattern--b22e5153-ac28-4cc6-865c-2054e36285cb,Resource Forking,attack-pattern,T1564.009
+attack-pattern--b24e2a20-3b3d-4bf0-823b-1ed765398fb0,Account Access Removal,attack-pattern,T1531
+attack-pattern--b2d03cea-aec1-45ca-9744-9ee583c1e1cc,Credential Stuffing,attack-pattern,T1110.004
+attack-pattern--b3d682b6-98f2-4fb0-aa3b-b4df007ca70a,Obfuscated Files or Information,attack-pattern,T1027
+attack-pattern--b4409cd8-0da9-46e1-a401-a241afd4d1cc,Multi-Factor Authentication,attack-pattern,T1556.006
+attack-pattern--b4694861-542c-48ea-9eb1-10d356e7140a,Remote Email Collection,attack-pattern,T1114.002
+attack-pattern--b46a801b-fd98-491c-a25a-bca25d6e3001,IIS Components,attack-pattern,T1505.004
+attack-pattern--b4b7458f-81f2-4d38-84be-1c5ba0167a52,Invalid Code Signature,attack-pattern,T1036.001
+attack-pattern--b5327dd1-6bf9-4785-a199-25bcbd1f4a9d,Run Virtual Instance,attack-pattern,T1564.006
+attack-pattern--b577dfc1-0177-4522-8d5a-782127c8592b,Polymorphic Code,attack-pattern,T1027.014
+attack-pattern--b6075259-dba3-44e9-87c7-e954f37ec0d5,Password Policy Discovery,attack-pattern,T1201
+attack-pattern--b6301b64-ef57-4cce-bb0b-77026f14a8db,Event Triggered Execution,attack-pattern,T1546
+attack-pattern--b63a34e8-0a61-4c97-a23b-bf8a2ed812e2,Unix Shell Configuration Modification,attack-pattern,T1546.004
+attack-pattern--b77cf5f3-6060-475d-bd60-40ccbf28fdc2,Forced Authentication,attack-pattern,T1187
+attack-pattern--b7dc639b-24cd-482d-a7f1-8897eda21023,SID-History Injection,attack-pattern,T1134.005
+attack-pattern--b8017880-4b1e-42de-ad10-ae7ac6705166,Network Boundary Bridging,attack-pattern,T1599
+attack-pattern--b80d107d-fa0d-4b60-9684-b0433e8bdba0,Data Encrypted for Impact,attack-pattern,T1486
+attack-pattern--b831f51c-d22f-4724-bbab-60d056bd1150,Prevent Command History Logging,attack-pattern,T1690
+attack-pattern--b83e166d-13d7-4b52-8677-dff90c548fd7,Subvert Trust Controls,attack-pattern,T1553
+attack-pattern--b84903f0-c7d5-435d-a69e-de47cc3578c0,Elevated Execution with Prompt,attack-pattern,T1548.004
+attack-pattern--b8902400-e6c5-4ba2-95aa-2d35b442b118,Encrypted Channel,attack-pattern,T1573
+attack-pattern--b8cfed42-6a8a-4989-ad72-541af74475ec,Authentication Package,attack-pattern,T1547.002
+attack-pattern--b97f1d35-4249-4486-a6b5-ee60ccf24fab,Regsvr32,attack-pattern,T1218.010
+attack-pattern--baf60e1a-afe5-4d31-830f-1b1ba2351884,Software,attack-pattern,T1592.002
+attack-pattern--bb5a00de-e086-4859-a231-fa793f6797e2,Input Capture,attack-pattern,T1056
+attack-pattern--bb5e59c4-abe7-40c7-8196-e373cb1e5974,Spearphishing Voice,attack-pattern,T1566.004
+attack-pattern--bbc3cba7-84ae-410d-b18b-16750731dfa2,Exploits,attack-pattern,T1587.004
+attack-pattern--bbde9781-60aa-4b8a-a911-895b0c1b3872,Disable or Modify Tools,attack-pattern,T1685
+attack-pattern--bbe5b322-e2af-4a5e-9625-a4e62bf84ed3,Social Media,attack-pattern,T1593.001
+attack-pattern--bc0f5e80-91c0-4e04-9fbb-e4e332c85dae,Component Object Model Hijacking,attack-pattern,T1546.015
+attack-pattern--bc76d0a4-db11-4551-9ac4-01a469cfb161,Credentials,attack-pattern,T1589.001
+attack-pattern--bd369cd9-abb8-41ce-b5bb-fff23ee86c00,Compromise Software Supply Chain,attack-pattern,T1195.002
+attack-pattern--bd5b58a4-a52d-4a29-bc0d-3f1d3968eb6b,Rename Legitimate Utilities,attack-pattern,T1036.003
+attack-pattern--be055942-6e63-49d7-9fa1-9cb7d8a8f3f4,Bidirectional Communication,attack-pattern,T1102.002
+attack-pattern--be2dcee9-a7a7-4e38-afd6-21b31ecc3d63,Exploitation for Client Execution,attack-pattern,T1203
+attack-pattern--bed04f7d-e48a-4e76-bd0f-4c57fe31fc46,Wordlist Scanning,attack-pattern,T1595.003
+attack-pattern--bed81616-3dde-4685-be6e-ba9820f9a7ed,Email Bombing,attack-pattern,T1667
+attack-pattern--bf147104-abf9-4221-95d1-e81585859441,Outlook Home Page,attack-pattern,T1137.004
+attack-pattern--bf176076-b789-408e-8cba-7275e81c0ada,Asymmetric Cryptography,attack-pattern,T1573.002
+attack-pattern--bf1b6176-597c-4600-bfcd-ac989670f96b,Exfiltration to Cloud Storage,attack-pattern,T1567.002
+attack-pattern--bf90d72c-c00b-45e3-b3aa-68560560d4c5,Lateral Tool Transfer,attack-pattern,T1570
+attack-pattern--bf96a5a3-3bce-43b7-8597-88545984c07b,Path Interception by Unquoted Path,attack-pattern,T1574.009
+attack-pattern--c071d8c1-3b3a-4f22-9407-ca4e96921069,Install Digital Certificate,attack-pattern,T1608.003
+attack-pattern--c0dfe7b0-b873-4618-9ff8-53e31f70907f,Startup Items,attack-pattern,T1037.005
+attack-pattern--c1b68a96-3c48-49ea-a6c0-9b27359f9c19,System Language Discovery,attack-pattern,T1614.001
+attack-pattern--c21d5a77-d422-4a69-acd7-2c53c1faa34b,Non-Application Layer Protocol,attack-pattern,T1095
+attack-pattern--c283d88f-8c23-4318-9da5-3d50cecad756,Container CLI/API,attack-pattern,T1059.013
+attack-pattern--c2e147a9-d1a8-4074-811a-d8789202d916,Steganography,attack-pattern,T1027.003
+attack-pattern--c2f59d25-87fe-44aa-8f83-e8e59d077bf5,DNS Server,attack-pattern,T1584.002
+attack-pattern--c325b232-d5bc-4dde-a3ec-71f3db9e8adc,Protocol or Service Impersonation,attack-pattern,T1001.003
+attack-pattern--c32f7008-9fea-41f7-8366-5eb9b74bd896,Query Registry,attack-pattern,T1012
+attack-pattern--c3888c54-775d-4b2f-b759-75a2ececcbfd,Data Transfer Size Limits,attack-pattern,T1030
+attack-pattern--c3c8c916-2f3c-4e71-94b2-240bdfc996f0,Web Session Cookie,attack-pattern,T1550.004
+attack-pattern--c3d4bdd9-2cfe-4a80-9d0c-07a29ecdce8f,Domain Accounts,attack-pattern,T1078.002
+attack-pattern--c48a67ee-b657-45c1-91bf-6cdbe27205f8,Regsvcs/Regasm,attack-pattern,T1218.009
+attack-pattern--c615231b-f253-4f58-9d47-d5b4cbdb6839,Install Root Certificate,attack-pattern,T1553.004
+attack-pattern--c675646d-e204-4aa8-978d-e3d6d65885c4,Endpoint Denial of Service,attack-pattern,T1499
+attack-pattern--c726e0a2-a57a-4b7b-a973-d0f013246617,Compile After Delivery,attack-pattern,T1027.004
+attack-pattern--c7660f19-f8c5-4ae3-a5e5-24381c270376,Safe Mode Boot,attack-pattern,T1688
+attack-pattern--c877e33f-1df6-40d6-b1e7-ce70f16f4979,System Location Discovery,attack-pattern,T1614
+attack-pattern--c8e87b83-edbb-48d4-9295-4974897525b7,BITS Jobs,attack-pattern,T1197
+attack-pattern--c92e3d68-2349-49e4-a341-7edca2deff96,MSBuild,attack-pattern,T1127.001
+attack-pattern--ca9d3402-ada3-484d-876a-d717bd6e05f2,Domain Fronting,attack-pattern,T1090.004
+attack-pattern--cabe189c-a0e3-4965-a473-dcff00f17213,ARP Cache Poisoning,attack-pattern,T1557.002
+attack-pattern--cba37adb-d6fb-4610-b069-dd04c0643384,Security Software Discovery,attack-pattern,T1518.001
+attack-pattern--cbb66055-0325-4111-aca0-40547b6ad5b0,Hidden Window,attack-pattern,T1564.003
+attack-pattern--cc3502b5-30cc-4473-ad48-42d51a6ef6d1,Python,attack-pattern,T1059.006
+attack-pattern--cc36eeae-2209-4e63-89d3-c97e19edf280,Relocate Malware,attack-pattern,T1070.010
+attack-pattern--cc723aff-ec88-40e3-a224-5af9fd983cc4,Identify Roles,attack-pattern,T1591.004
+attack-pattern--cc7b8c4e-9be0-47ca-b0bb-83915ec3ee2f,Data Encoding,attack-pattern,T1132
+attack-pattern--cc89ecbd-3d33-4a41-bcca-001e702d18fd,AppInit DLLs,attack-pattern,T1546.010
+attack-pattern--cca0ccb6-a068-4574-a722-b1556f86833a,Phishing for Information,attack-pattern,T1598
+attack-pattern--cd92d2b8-ce43-4666-9472-f1b4b9f4f8be,Impersonation,attack-pattern,T1684.001
+attack-pattern--cdfc5f0a-9bb9-4352-b896-553cfa2d8fd8,Establish Accounts,attack-pattern,T1585
+attack-pattern--ce4b7013-640e-48a9-b501-d0025a95f4bf,Screensaver,attack-pattern,T1546.002
+attack-pattern--ceaeb6d8-95ee-4da2-9d42-dc6aa6ca43ae,Conditional Access Policies,attack-pattern,T1556.009
+attack-pattern--cf1c2504-433f-4c4e-a1f8-91de45a0318c,Create Cloud Instance,attack-pattern,T1578.002
+attack-pattern--cfb525cc-5494-401d-a82b-2539ca46a561,Cloud Secrets Management Stores,attack-pattern,T1555.006
+attack-pattern--cff94884-3b1c-4987-a70b-6d5643c621c3,Code Repositories,attack-pattern,T1213.003
+attack-pattern--d0613359-5781-4fd2-b5be-c269270be1f6,Transmitted Data Manipulation,attack-pattern,T1565.002
+attack-pattern--d0b4fcdb-d67d-4ed2-99ce-788b12f8c0f4,/etc/passwd and /etc/shadow,attack-pattern,T1003.008
+attack-pattern--d10cbd34-42e3-45c0-84d2-535a09849584,Launch Agent,attack-pattern,T1543.001
+attack-pattern--d1fcf083-a721-4223-aedf-bf8960798d62,Windows Command Shell,attack-pattern,T1059.003
+attack-pattern--d21bb61f-08ad-4dc1-b001-81ca6cb79954,Acquire Access,attack-pattern,T1650
+attack-pattern--d245808a-7086-4310-984a-a84aaaa43f8f,Patch System Image,attack-pattern,T1601.001
+attack-pattern--d273434a-448e-4598-8e14-607f4a0d5e27,Silver Ticket,attack-pattern,T1558.002
+attack-pattern--d28ef391-8ed4-45dc-bc4a-2f43abf54416,Data from Information Repositories,attack-pattern,T1213
+attack-pattern--d2c4e5ea-dbdf-4113-805a-b1e2a337fb33,Clear Persistence,attack-pattern,T1070.009
+attack-pattern--d2d642da-61ff-4211-b4df-7923c9ca220c,Hypervisor CLI,attack-pattern,T1059.012
+attack-pattern--d336b553-5da9-46ca-98a8-0b23f49fb447,Windows Credential Manager,attack-pattern,T1555.004
+attack-pattern--d349c66e-18e1-4d8b-a2d7-65af7cbd2ba0,Masquerade Account Name,attack-pattern,T1036.010
+attack-pattern--d40239b3-05ff-46d8-9bdd-b46d13463ef9,Hardware Additions,attack-pattern,T1200
+attack-pattern--d4287702-e2f7-4946-bdfa-2c7f5aaa5032,Remote Desktop Software,attack-pattern,T1219.002
+attack-pattern--d45a3d09-b3cf-48f4-9f0f-f521ee5cb05c,Data Destruction,attack-pattern,T1485
+attack-pattern--d467bc38-284b-4a00-96ac-125f447799fc,Non-Standard Encoding,attack-pattern,T1132.002
+attack-pattern--d4b96d2c-1032-4b22-9235-2b5b649d0605,Domain Controller Authentication,attack-pattern,T1556.001
+attack-pattern--d4bdbdea-eaec-4071-b4f9-5105e12ea4b6,Transfer Data to Cloud Account,attack-pattern,T1537
+attack-pattern--d4dc46e3-5ba5-45b9-8204-010867cacfcb,HTML Smuggling,attack-pattern,T1027.006
+attack-pattern--d511a6f6-4a33-41d5-bc95-c343875d1377,Command Obfuscation,attack-pattern,T1027.010
+attack-pattern--d63a3fb8-9452-4e9d-a60a-54be68d5998c,File Deletion,attack-pattern,T1070.004
+attack-pattern--d742a578-d70e-4d0e-96a6-02a9c30204e6,Drive-by Compromise,attack-pattern,T1189
+attack-pattern--d74c4a7e-ffbf-432f-9365-7ebf1f787cab,Network Denial of Service,attack-pattern,T1498
+attack-pattern--d94b3ae9-8059-4989-8e9f-ea0f601f80a7,Cloud Administration Command,attack-pattern,T1651
+attack-pattern--da051493-ae9c-4b1b-9760-c009c46c9b56,Installer Packages,attack-pattern,T1546.016
+attack-pattern--db8f5003-3b20-48f0-9b76-123e44208120,Scanning IP Blocks,attack-pattern,T1595.001
+attack-pattern--dc31fe1e-d722-49da-8f5f-92c7b5aff534,Template Injection,attack-pattern,T1221
+attack-pattern--dca670cf-eeec-438f-8185-fd959d9ef211,RC Scripts,attack-pattern,T1037.004
+attack-pattern--dcaa092b-7de9-4a21-977f-7fcb77e89c48,Access Token Manipulation,attack-pattern,T1134
+attack-pattern--dd43c543-bb85-4a6f-aa6e-160d90d06a49,Multi-Factor Authentication Interception,attack-pattern,T1111
+attack-pattern--deb98323-e13f-4b0c-8d94-175379069062,Software Packing,attack-pattern,T1027.002
+attack-pattern--df8b2a25-8bdf-4856-953c-a04372b1c161,Web Protocols,attack-pattern,T1071.001
+attack-pattern--dfd7cc1d-e1d8-4394-a198-97c4cab8aa67,Visual Basic,attack-pattern,T1059.005
+attack-pattern--dfebc3b7-d19d-450b-81c7-6dafe4184c04,Hidden File System,attack-pattern,T1564.005
+attack-pattern--dfefe2ed-4389-4318-8762-f0272b350a1b,Systemd Service,attack-pattern,T1543.002
+attack-pattern--e0033c16-a07e-48aa-8204-7c3ca669998c,RDP Hijacking,attack-pattern,T1563.002
+attack-pattern--e01be9c5-e763-4caf-aeb7-000b416aef67,Create Account,attack-pattern,T1136
+attack-pattern--e0232cb0-ded5-4c2e-9dc7-2893142a5c11,XDG Autostart Entries,attack-pattern,T1547.013
+attack-pattern--e196b5c5-8118-4a1c-ab8a-936586ce3db5,Server,attack-pattern,T1584.004
+attack-pattern--e24fcba8-2557-4442-a139-1ee2f2e784db,Cloud Service Discovery,attack-pattern,T1526
+attack-pattern--e261a979-f354-41a8-963e-6cadac27c4bf,Malicious Copy and Paste,attack-pattern,T1204.004
+attack-pattern--e358d692-23c0-4a31-9eb6-ecc13a8d7735,Remote System Discovery,attack-pattern,T1018
+attack-pattern--e3a12395-188d-4051-9a16-ea8e14d07b88,Network Service Discovery,attack-pattern,T1046
+attack-pattern--e3b168bd-fcd7-439e-9382-2e6c2f63514d,Domain Properties,attack-pattern,T1590.001
+attack-pattern--e3b6daca-e963-4a69-aee6-ed4fd653ad58,Software Discovery,attack-pattern,T1518
+attack-pattern--e49920b0-6c54-40c1-9571-73723653205f,Cloud Service Dashboard,attack-pattern,T1538
+attack-pattern--e49ee9d2-0d98-44ef-85e5-5d3100065744,Thread Local Storage,attack-pattern,T1055.005
+attack-pattern--e4dc8c01-417f-458d-9ee0-bb0617c1b391,Debugger Evasion,attack-pattern,T1622
+attack-pattern--e51137a5-1cdc-499e-911a-abaedaa5ac86,Space after Filename,attack-pattern,T1036.006
+attack-pattern--e5d550f3-2202-4634-85f2-4a200a1d49b3,SEO Poisoning,attack-pattern,T1608.006
+attack-pattern--e624264c-033a-424d-9fd7-fc9c3bbdb03e,Pass the Hash,attack-pattern,T1550.002
+attack-pattern--e6919abc-99f9-4c6c-95a5-14761e7b2add,Ingress Tool Transfer,attack-pattern,T1105
+attack-pattern--e74de37c-a829-446c-937d-56a44f0e9306,Additional Email Delegate Permissions,attack-pattern,T1098.002
+attack-pattern--e7cbc1de-1f79-48ee-abfd-da1241c65a15,Code Signing Certificates,attack-pattern,T1588.003
+attack-pattern--e848506b-8484-4410-8017-3d235a52f5b3,Serverless Execution,attack-pattern,T1648
+attack-pattern--e8a0a025-3601-4755-abfb-8d08283329fb,TCC Manipulation,attack-pattern,T1548.006
+attack-pattern--e9b75bb0-b5ec-42c8-b728-f4f424d9c39e,Invisible Unicode,attack-pattern,T1027.018
+attack-pattern--ea016b56-ae0e-47fe-967a-cc0ad51af67f,Ptrace System Calls,attack-pattern,T1055.008
+attack-pattern--ea071aa0-8f17-416f-ab0d-2bab7e79003d,Power Settings,attack-pattern,T1653
+attack-pattern--ea4c2f9c-9df1-477c-8c42-6da1118f2ac4,Dynamic API Resolution,attack-pattern,T1027.007
+attack-pattern--eb062747-2193-45de-8fa2-e62549c37ddf,Remote Desktop Protocol,attack-pattern,T1021.001
+attack-pattern--eb125d40-0b2d-41ac-a71a-3229241c2cd3,Logon Script (Windows),attack-pattern,T1037.001
+attack-pattern--eb2cb5cb-ae87-4de0-8c35-da2a17aafb99,ListPlanting,attack-pattern,T1055.015
+attack-pattern--eb897572-8979-4242-a089-56f294f4c91d,Hide Infrastructure,attack-pattern,T1665
+attack-pattern--ebbe170d-aa74-4946-8511-9921243415a3,XSL Script Processing,attack-pattern,T1220
+attack-pattern--ec4be82f-940c-4dcb-87fe-2bbdd17c692f,Scan Databases,attack-pattern,T1596.005
+attack-pattern--ec8fc7e2-b356-455c-8db5-2e37be158e7d,Hidden Files and Directories,attack-pattern,T1564.001
+attack-pattern--ed2e45f9-d338-4eb2-8ce5-3a2e03323bc1,Create Snapshot,attack-pattern,T1578.001
+attack-pattern--ed730f20-0e44-48b9-85f8-0e2adeb76867,Determine Physical Locations,attack-pattern,T1591.001
+attack-pattern--ed7efd4d-ce28-4a19-a8e6-c58011eb2c7a,Office Test,attack-pattern,T1137.002
+attack-pattern--edadea33-549c-4ed1-9783-8f5a5853cbdf,Develop Capabilities,attack-pattern,T1587
+attack-pattern--edf91964-b26e-4b4a-9600-ccacd7d7df24,NTDS,attack-pattern,T1003.003
+attack-pattern--ee474564-64be-4b83-a958-53f238f49b01,Cloud Firewall,attack-pattern,T1686.001
+attack-pattern--eec096b8-c207-43df-b6c1-11523861e452,Disable or Modify System Firewall,attack-pattern,T1686
+attack-pattern--eec23884-3fa1-4d8a-ac50-6f104d51e235,Steganography,attack-pattern,T1001.002
+attack-pattern--ef67e13e-5598-4adc-bdb2-998225874fa9,Malicious Link,attack-pattern,T1204.001
+attack-pattern--f005e783-57d4-4837-88ad-dbe7faee1c51,Application Access Token,attack-pattern,T1550.001
+attack-pattern--f0589bc3-a6ae-425a-a3d5-5659bfee07f4,LSASS Driver,attack-pattern,T1547.008
+attack-pattern--f1951e8a-500e-4a26-8803-76d95c4554b4,Service Execution,attack-pattern,T1569.002
+attack-pattern--f232fa7a-025c-4d43-abc7-318e81a73d65,Cloud Accounts,attack-pattern,T1078.004
+attack-pattern--f244b8dd-af6c-4391-a497-fc03627ce995,Environmental Keying,attack-pattern,T1480.001
+attack-pattern--f24faf46-3b26-4dbb-98f2-63460498e433,Fallback Channels,attack-pattern,T1008
+attack-pattern--f2514ae4-4e9b-4f26-a5ba-c4ae85fe93c3,Local Storage Discovery,attack-pattern,T1680
+attack-pattern--f2857333-11d4-45bf-b064-2c28d8525be5,NTFS File Attributes,attack-pattern,T1564.004
+attack-pattern--f2877f7f-9a4c-4251-879f-1224e3006bee,Kerberoasting,attack-pattern,T1558.003
+attack-pattern--f303a39a-6255-4b89-aecc-18c4d8ca7163,DCSync,attack-pattern,T1003.006
+attack-pattern--f3c544dc-673c-4ef3-accb-53229f1ae077,System Time Discovery,attack-pattern,T1124
+attack-pattern--f3d95a1f-bba2-44ce-9af7-37866cd63fd0,At,attack-pattern,T1053.002
+attack-pattern--f4599aa0-4f85-4a32-80ea-fc39dc965945,Dynamic-link Library Injection,attack-pattern,T1055.001
+attack-pattern--f4b843c1-7e92-4701-8fed-ce82f8be2636,Exploits,attack-pattern,T1588.005
+attack-pattern--f4c1826f-a322-41cd-9557-562100848c84,Modify Authentication Process,attack-pattern,T1556
+attack-pattern--f4c3f644-ab33-433d-8648-75cc03a95792,Udev Rules,attack-pattern,T1546.017
+attack-pattern--f5946b5e-9408-485f-a7f7-b5efc88909b6,Credential API Hooking,attack-pattern,T1056.004
+attack-pattern--f5bb433e-bdf6-4781-84bc-35e97e43be89,Firmware Corruption,attack-pattern,T1495
+attack-pattern--f5d8eed6-48a9-4cdf-a3d7-d1ffa99c3d2a,Inhibit System Recovery,attack-pattern,T1490
+attack-pattern--f63fe421-b1d1-45c0-b8a7-02cd16ff2bed,Netsh Helper DLL,attack-pattern,T1546.007
+attack-pattern--f6ad61ee-65f3-4bd0-a3f5-2f0accb36317,Spearphishing via Service,attack-pattern,T1566.003
+attack-pattern--f6dacc85-b37d-458e-b58d-74fc4bbf5755,Internal Proxy,attack-pattern,T1090.001
+attack-pattern--f7827069-0bf2-4764-af4f-23fae0d181b7,Dead Drop Resolver,attack-pattern,T1102.001
+attack-pattern--f7c0689c-4dbd-489b-81be-7cb7c7079ade,Junk Data,attack-pattern,T1001.001
+attack-pattern--f8ba7d61-11c5-4130-bafd-7c3ff5fbf4b5,vSphere Installation Bundles,attack-pattern,T1505.006
+attack-pattern--f8ef3a62-3f44-40a4-abca-761ab235c436,Container API,attack-pattern,T1552.007
+attack-pattern--f9cc4d06-775f-4ee1-b401-4e2cc0da30ba,Domains,attack-pattern,T1584.001
+attack-pattern--f9e9365a-9ca2-4d9c-8e7c-050d73d1101a,SQL Stored Procedures,attack-pattern,T1505.001
+attack-pattern--fa44a152-ac48-441e-a524-dd7b04b8adcd,Network Device Authentication,attack-pattern,T1556.004
+attack-pattern--fb640c43-aa6b-431e-a961-a279010424ac,Disk Content Wipe,attack-pattern,T1561.001
+attack-pattern--fb75213f-cfb0-40bf-a02f-3bad93d6601e,Messaging Applications,attack-pattern,T1213.005
+attack-pattern--fb8d023d-45be-47e9-bc51-f56bcae6435b,Exfiltration Over Unencrypted Non-C2 Protocol,attack-pattern,T1048.003
+attack-pattern--fbd91bfc-75c2-4f0c-8116-3b4e722906b3,Compression,attack-pattern,T1027.015
+attack-pattern--fc742192-19e3-466c-9eb5-964a97b29490,Dylib Hijacking,attack-pattern,T1574.004
+attack-pattern--fdc47f44-dd32-4b99-af5f-209f556f63c2,Local Accounts,attack-pattern,T1078.003
+attack-pattern--fde016f6-211a-41c8-a4ab-301f1e419c62,Wi-Fi Networks,attack-pattern,T1669
+attack-pattern--fe926152-f431-4baf-956c-4ad3cb0bf23b,Exploitation for Stealth,attack-pattern,T1211
+attack-pattern--ff73aa03-0090-4464-83ac-f89e233c02bc,System Shutdown/Reboot,attack-pattern,T1529
+attack-pattern--ffbcfdb0-de22-4106-9ed3-fc23c8a01407,MMC,attack-pattern,T1218.014
+attack-pattern--ffe59ad3-ad9b-4b9f-b74f-5beb3c309dc1,Process Argument Spoofing,attack-pattern,T1564.010
+attack-pattern--ffeb0780-356e-4261-b036-cfb6bd234335,COR_PROFILER,attack-pattern,T1574.012
+intrusion-set--01e28736-2ffc-455b-9880-ed4d1407ae07,Indrik Spider,intrusion-set,G0119
+intrusion-set--b7f627e2-0817-4cd5-8d50-e75f8aa85cc6,LuminousMoth,intrusion-set,G1014
+intrusion-set--918da025-04bd-48af-b6c4-f3e4d1b915eb,Medusa Group,intrusion-set,G1051
+intrusion-set--dd2d9ca6-505b-4860-a604-233685b802c7,Wizard Spider,intrusion-set,G0102
+intrusion-set--03506554-5f37-4f8f-9ce4-0e9f01a1b484,Elderwood,intrusion-set,G0066
+intrusion-set--3753cc21-2dae-4dfb-8481-d004e74502cc,FIN7,intrusion-set,G0046
+intrusion-set--461b8e25-8f4a-4ea2-a4a8-e39df7ce6630,UNC3886,intrusion-set,G1048
+intrusion-set--e1fc262c-dad2-4b82-abda-5f08dd134971,Velvet Ant,intrusion-set,G1047
+intrusion-set--f8cb7b36-62ef-4488-8a6d-a7033e3271c1,WIRTE,intrusion-set,G0090
+intrusion-set--9b36c218-4d80-4ec6-a68d-cc2886bbe410,Star Blizzard,intrusion-set,G1033
+intrusion-set--1c63d4ec-0a75-4daa-b1df-0d11af3d3cc1,Dragonfly,intrusion-set,G0035
+intrusion-set--c4d50cdf-87ce-407d-86d8-862883485842,APT-C-36,intrusion-set,G0099
+intrusion-set--4ca1929c-7d64-4aab-b849-badbfc0c760d,OilRig,intrusion-set,G0049
+intrusion-set--96e239be-ad99-49eb-b127-3007b8c1bec9,Equation,intrusion-set,G0020
+intrusion-set--c21dd6f1-1364-4a70-a1f7-783080ec34ee,Fox Kitten,intrusion-set,G0117
+intrusion-set--c93fccb1-e8e8-42cf-ae33-2ad1d183913a,Lazarus Group,intrusion-set,G0032
+intrusion-set--64b52e7d-b2c4-4a02-9372-08a463f5dc11,Aquatic Panda,intrusion-set,G0143
+intrusion-set--f3be6240-f68e-47e1-90d2-ad8f3b3bb8a6,Daggerfly,intrusion-set,G1034
+intrusion-set--35d1b3be-49d4-42f1-aaa6-ef159c880bca,TeamTNT,intrusion-set,G0139
+intrusion-set--7eda3dd8-b09b-4705-8090-c2ad9fb8c14d,TA505,intrusion-set,G0092
+intrusion-set--ead23196-d7b6-4ce6-a124-4ab4b67d81bd,Inception,intrusion-set,G0100
+intrusion-set--16ade1aa-0ea1-4bb7-88cc-9079df2ae756,admin@338,intrusion-set,G0018
+intrusion-set--6fe8a2a1-a1b0-4af8-953d-4babd329f8f8,BlackTech,intrusion-set,G0098
+intrusion-set--c0291346-defe-48d7-9542-9e074ba1bdfb,APT42,intrusion-set,G1044
+intrusion-set--bf668120-e9a6-4017-a014-bfc0f5232656,Malteiro,intrusion-set,G1026
+intrusion-set--cc613a49-9bfa-4e22-98d1-15ffbb03f034,Earth Lusca,intrusion-set,G1006
+intrusion-set--0ec2f388-bf0f-4b5c-97b1-fc736d26c25f,Kimsuky,intrusion-set,G0094
+intrusion-set--ecbf507f-6786-4121-a4cc-0fd6a8d3a29d,Play,intrusion-set,G1040
+intrusion-set--381fcf73-60f6-4ab2-9991-6af3cbc35192,Sandworm Team,intrusion-set,G0034
+intrusion-set--13ef3485-70d2-4567-b934-0e83c1eafcf1,TA577,intrusion-set,G1037
+intrusion-set--7a19ecb1-3c65-4de3-a230-993516aed6a6,Turla,intrusion-set,G0010
+intrusion-set--5cbe0d3b-6fb1-471f-b591-4b192915116d,Suckfly,intrusion-set,G0039
+intrusion-set--a7f57cc1-4540-4429-823f-f4e56b8473c9,Ember Bear,intrusion-set,G1003
+intrusion-set--2a7914cf-dff3-428d-ab0f-1014d1c28aeb,FIN6,intrusion-set,G0037
+intrusion-set--d13c8a7f-740b-4efa-a232-de7d6bb05321,Silence,intrusion-set,G0091
+intrusion-set--17862c7d-9e60-48a0-b48e-da4dc4c3f6b0,Patchwork,intrusion-set,G0040
+intrusion-set--bef4c620-0787-42a8-a96d-b7eb6e85917c,APT28,intrusion-set,G0007
+intrusion-set--64d5f96a-f121-4d19-89f6-6709f5c49faa,Aoqin Dragon,intrusion-set,G1007
+intrusion-set--8b1e16f6-e7c8-4b7a-a5df-f81232c13e2f,Cinnamon Tempest,intrusion-set,G1021
+intrusion-set--f29b7c5e-2439-42ad-a86f-9f8984fafae3,HEXANE,intrusion-set,G1001
+intrusion-set--9e729a7e-0dd6-4097-95bf-db8d64911383,Darkhotel,intrusion-set,G0012
+intrusion-set--6713ab67-e25b-49cc-808d-2b36d4fbc35c,Ke3chang,intrusion-set,G0004
+intrusion-set--174279b4-399f-4ddb-966e-5efedd1dd5f2,Volt Typhoon,intrusion-set,G1017
+intrusion-set--32bca8ff-d900-4877-aa65-d70baa041b74,Leafminer,intrusion-set,G0077
+intrusion-set--f9d6633a-55e6-4adc-9263-6ae080421a13,Magic Hound,intrusion-set,G0059
+intrusion-set--899ce53f-13a0-479b-a0e4-67d46e241542,APT29,intrusion-set,G0016
+intrusion-set--129f2f77-1ab2-4c35-bd5e-21260cee92af,EXOTIC LILY,intrusion-set,G1011
+intrusion-set--dc6fe6ee-04c2-49be-ba3d-f38d2463c02a,Cobalt Group,intrusion-set,G0080
+intrusion-set--39d6890e-7f23-4474-b8ef-e7b0343c5fc8,Andariel,intrusion-set,G0138
+intrusion-set--2688b13e-8e71-405a-9c40-0dee94bddf87,HAFNIUM,intrusion-set,G0125
+intrusion-set--44e43fad-ffcb-4210-abcf-eaaed9735f80,APT39,intrusion-set,G0087
+intrusion-set--269e8108-68c6-4f99-b911-14b2e765dec2,MuddyWater,intrusion-set,G0069
+intrusion-set--00f67a77-86a4-4adf-be26-1a54fc713340,APT38,intrusion-set,G0082
+intrusion-set--e44e0985-bc65-4a8f-b578-211c858128e3,Transparent Tribe,intrusion-set,G0134
+intrusion-set--247cb30b-955f-42eb-97a5-a89fef69341e,APT32,intrusion-set,G0050
+intrusion-set--93f52415-0fe4-4d3d-896c-fc9b8e88ab90,BRONZE BUTLER,intrusion-set,G0060
+intrusion-set--5f3d0238-d058-44a9-8812-3dd1b6741a8c,POLONIUM,intrusion-set,G1005
+intrusion-set--c1aab4c9-4c34-4f4f-8541-d529e46a07f9,APT5,intrusion-set,G1023
+intrusion-set--9735c036-8ebe-47e9-9c77-b0ae656dab93,BackdoorDiplomacy,intrusion-set,G0135
+intrusion-set--7113eaa5-ba79-4fb3-b68a-398ee9cd698e,Leviathan,intrusion-set,G0065
+intrusion-set--319fd652-edde-46b2-9987-3519493989f5,Storm-1811,intrusion-set,G1046
+intrusion-set--fa19de15-6169-428d-9cd6-3ca3d56075b7,Ajax Security Team,intrusion-set,G0130
+intrusion-set--46bb06cb-f2d9-4b37-8c92-a27e224ad90d,Akira,intrusion-set,G1024
+intrusion-set--420ac20b-f2b9-42b8-aa1a-6d4b72895ca4,Mustang Panda,intrusion-set,G0129
+intrusion-set--d8bc9788-4f7d-41a9-9e9d-ee1ea18a8cf7,LAPSUS$,intrusion-set,G1004
+intrusion-set--8c1f0187-0826-4320-bddc-5f326cfcfe2c,Chimera,intrusion-set,G0114
+intrusion-set--467271fd-47c0-4e90-a3f9-d84f5cf790d0,TA2541,intrusion-set,G1018
+intrusion-set--b516b235-fc7d-4635-aca5-3d33312339c3,ToddyCat,intrusion-set,G1022
+intrusion-set--7f848c02-4d1e-4808-a4ae-4670681370a9,BITTER,intrusion-set,G1002
+intrusion-set--c416b28c-103b-4df1-909e-78089a7e0e5f,RTM,intrusion-set,G0048
+intrusion-set--222fbd21-fc4f-4b7e-9f85-0e6e3a76c33f,menuPass,intrusion-set,G0045
+intrusion-set--7b404cd0-3ae9-41d4-90c0-023793d35d97,Storm-0501,intrusion-set,G1053
+intrusion-set--56319646-eb6e-41fc-ae53-aadfa7adb924,Tropic Trooper,intrusion-set,G0081
+intrusion-set--0d4ac089-ced4-4cc4-a989-174d08e6d030,Mustard Tempest,intrusion-set,G1020
+intrusion-set--fe8796a4-2a02-41a0-9d27-7aa1e995feb6,APT19,intrusion-set,G0073
+intrusion-set--4c4a7846-45d5-4761-8eea-725fa989914c,Moses Staff,intrusion-set,G1009
+intrusion-set--df71bb3b-813c-45eb-a8bc-f2a419837411,Molerats,intrusion-set,G0021
+intrusion-set--894aab42-3371-47b1-8859-a4a074c804c8,Stealth Falcon,intrusion-set,G0038
+intrusion-set--8cf6e33b-b6ef-4a1f-a77c-0ecdde93161f,MirrorFace,intrusion-set,G1054
+intrusion-set--813636db-3939-4a45-bea9-6113e970c029,DarkVishnya,intrusion-set,G0105
+intrusion-set--4a2ce82e-1a74-468a-a6fb-bbead541383c,APT37,intrusion-set,G0067
+intrusion-set--ebd7ce77-c9ba-4fba-bb28-58296ac66559,VOID MANTICORE,intrusion-set,G1055
+intrusion-set--d519164e-f5fa-4b8c-a1fb-cf0172ad0983,Threat Group-1314,intrusion-set,G0028
+intrusion-set--18854f55-ac7c-4634-bd9a-352dd07613b7,APT41,intrusion-set,G0096
+intrusion-set--cb41e991-65f4-4668-a65f-f4200545b5a1,INC Ransom,intrusion-set,G1032
+intrusion-set--fd66436e-4d33-450e-ac4c-f7810f1c85f4,FIN13,intrusion-set,G1016
+intrusion-set--7331c66a-5601-4d3f-acf6-ad9e3035eb40,Group5,intrusion-set,G0043
+intrusion-set--f9c06633-dcff-48a1-8588-759e7cec5694,PLATINUM,intrusion-set,G0068
+intrusion-set--06a11b7e-2a36-47fe-8d3e-82c265df3258,GALLIUM,intrusion-set,G0093
+intrusion-set--fbe9387f-34e6-4828-ac28-3080020c597b,FIN10,intrusion-set,G0051
+intrusion-set--c5947e1c-1cbc-434c-94b8-27c7e3be0fff,Winnti Group,intrusion-set,G0044
+intrusion-set--fd19bd82-1b14-49a1-a176-6cdc46b8a826,FIN8,intrusion-set,G0061
+intrusion-set--44102191-3a31-45f8-acbe-34bdb441d5ad,Rocke,intrusion-set,G0106
+intrusion-set--2c40f629-6cf9-4f75-af32-9a98caec24ae,RedEcho,intrusion-set,G1042
+intrusion-set--674582ec-51c4-42ce-b409-797239e37a2a,Saint Bear,intrusion-set,G1031
+intrusion-set--44d37b89-a739-4810-9111-0d2617a8939b,Scattered Spider,intrusion-set,G1015
+intrusion-set--3ea7add5-5b8f-45d8-b1f1-905d2729d62a,CURIUM,intrusion-set,G1012
+intrusion-set--4e868dad-682d-4897-b8df-2dc98f46c68a,Windigo,intrusion-set,G0124
+intrusion-set--73a80fab-2aa3-48e0-a4d0-3a4828200aee,Blue Mockingbird,intrusion-set,G0108
+intrusion-set--82323c70-4186-4b61-94f5-b227c3b28e89,RedCurl,intrusion-set,G1039
+intrusion-set--d0b3393b-3bec-4ba3-bda9-199d30db47b6,FIN4,intrusion-set,G0085
+intrusion-set--46599a4a-77ee-4697-9474-2683b6464859,Contagious Interview,intrusion-set,G1052
+intrusion-set--1f21da59-6a13-455b-afd0-d58d0a5a7d27,Gorgon Group,intrusion-set,G0078
+intrusion-set--3fc023b2-c5cc-481d-9c3e-70141ae1a87e,Sidewinder,intrusion-set,G0121
+intrusion-set--54dfec3e-6464-4f74-9d69-b7c817b7e5a3,Higaisa,intrusion-set,G0126
+intrusion-set--f047ee18-7985-4946-8bfb-4ed754d3a0dd,APT30,intrusion-set,G0013
+intrusion-set--afec6dc3-a18e-4b62-b1a4-5510e1a498d1,Windshift,intrusion-set,G0112
+intrusion-set--6eded342-33e5-4451-b6b2-e1c62863129f,Confucius,intrusion-set,G0142
+intrusion-set--02b16bd6-ae88-417a-8a3f-02c5e166175a,BlackByte,intrusion-set,G1043
+intrusion-set--fb366179-766c-4a4a-afa1-52bff1fd601c,Threat Group-3390,intrusion-set,G0027
+intrusion-set--1c3dcf91-b859-4aae-a09c-ae26dc8b6390,Salt Typhoon,intrusion-set,G1045
+intrusion-set--c5b81590-6814-4d2a-8baa-15c4b6c7f960,Tonto Team,intrusion-set,G0131
+intrusion-set--2e290bfe-93b5-48ce-97d6-edcd6d32b7cf,Gamaredon Group,intrusion-set,G0047
+intrusion-set--b8137919-38cb-4db0-90f3-437be885faba,Agrius,intrusion-set,G1030
+intrusion-set--56a05d27-4d47-418a-b330-781c5614f202,Sea Turtle,intrusion-set,G1041
+intrusion-set--f40eb8ce-2a74-4e56-89a1-227021410142,Rancor,intrusion-set,G0075
+intrusion-set--e6db1e55-b199-4b6b-8633-989345ee45e0,Moonstone Sleet,intrusion-set,G1036
+intrusion-set--94873029-f950-4268-9cfd-5032e15cb182,TA551,intrusion-set,G0127
+intrusion-set--a0cb9370-e39b-44d5-9f50-ef78e412b973,Axiom,intrusion-set,G0001
+intrusion-set--8a831aaa-f3e0-47a3-bed8-a9ced744dd12,Dark Caracal,intrusion-set,G0070
+intrusion-set--fed4f0a2-4347-4530-b0f5-6dfd49b29172,Nomadic Octopus,intrusion-set,G0133
+intrusion-set--c47f937f-1022-4f42-8525-e7a4779a14cb,APT12,intrusion-set,G0005
+intrusion-set--0bbdf25b-30ff-4894-a1cd-49260d0dd2d9,APT3,intrusion-set,G0022
+intrusion-set--5ce5392a-3a6c-4e07-9df3-9b6a9159ac45,Putter Panda,intrusion-set,G0024
+intrusion-set--bfc5ddb3-4dfb-4278-8928-020e1b3feddd,Metador,intrusion-set,G1013
+intrusion-set--62a64fd3-aaf7-4d09-a375-d6f8bb118481,TA459,intrusion-set,G0062
+intrusion-set--4283ae19-69c7-4347-a35e-b56f08eb660b,ZIRCONIUM,intrusion-set,G0128
+intrusion-set--6a2e693f-24e5-451a-9f88-b36a108e5662,APT1,intrusion-set,G0006
+intrusion-set--2a158b0a-7ef8-43cb-9985-bf34d1e12050,Naikon,intrusion-set,G0019
+intrusion-set--d1acfbb3-647b-4723-9154-800ec119006e,Sowbug,intrusion-set,G0054
+intrusion-set--88489675-d216-4884-a98f-49a89fcc1643,Mofang,intrusion-set,G0103
+intrusion-set--38863958-a201-4ce1-9dbe-539b0b6804e0,Machete,intrusion-set,G0095
+intrusion-set--85403903-15e0-4f9f-9be4-a259ecad4022,FIN5,intrusion-set,G0053
+intrusion-set--75a07184-a7e5-4222-95a1-a04dbc96a29c,Winter Vivern,intrusion-set,G1035
+intrusion-set--03be849d-b5a2-4766-9dda-48976bae5710,SideCopy,intrusion-set,G1008
+intrusion-set--fbd29c89-18ba-4c2d-b792-51c0adee049f,APT33,intrusion-set,G0064
+intrusion-set--88b7dbc2-32d3-4e31-af2f-3fc24e1582d7,Lotus Blossom,intrusion-set,G0030
+intrusion-set--c77c5576-ca19-42ed-a36f-4b4486a84133,GOLD SOUTHFIELD,intrusion-set,G0115
+intrusion-set--b2e34388-6938-4c59-a702-80dc219e15e3,Volatile Cedar,intrusion-set,G0123
+intrusion-set--1f0f9a14-11aa-49aa-9174-bcd0eaa979de,Evilnum,intrusion-set,G0120
+intrusion-set--8f5e8dc7-739d-4f5e-a8a1-a66e004d7063,Cleaver,intrusion-set,G0003
+intrusion-set--9538b1a4-4120-4e2d-bf59-3b11fcab05a4,TEMP.Veles,intrusion-set,G0088
+intrusion-set--6b9ebeb5-20bf-48b0-afb7-988d769a2f01,DarkHydrus,intrusion-set,G0079
+intrusion-set--b74f909f-8e52-4b69-b770-162bf59a1b4e,Whitefly,intrusion-set,G0107
+intrusion-set--90784c1e-4aba-40eb-9adf-7556235e6384,Silent Librarian,intrusion-set,G0122
+intrusion-set--38fd6a28-3353-4f2b-bb2b-459fecd5c648,APT18,intrusion-set,G0026
+intrusion-set--55033a4d-3ffe-46b2-99b4-2c1541e9ce1c,Carbanak,intrusion-set,G0008
+intrusion-set--5636b7b3-d99b-4edd-aa05-ee649c1d4ef1,Orangeworm,intrusion-set,G0071
+intrusion-set--a653431d-6a5e-4600-8ad3-609b5af57064,Deep Panda,intrusion-set,G0009
+intrusion-set--6688d679-ccdb-4f12-abf6-c7545dd767a4,The White Company,intrusion-set,G0089
+intrusion-set--7ecc3b4f-5cdb-457e-b55a-df376b359446,Poseidon Group,intrusion-set,G0033
+intrusion-set--abc5a1d4-f0dc-49d1-88a1-4a80e478bb03,LazyScripter,intrusion-set,G0140
+intrusion-set--2fd2be6a-d3a2-4a65-b499-05ea2693abee,Gallmaker,intrusion-set,G0084
+intrusion-set--7251b44b-6072-476c-b8d9-a6e32c355b28,MoustachedBouncer,intrusion-set,G1019
+intrusion-set--dcd81c6e-ebf7-4a16-93e0-9a97fa49c88a,CopyKittens,intrusion-set,G0052
+intrusion-set--d69e568e-9ac8-4c08-b32c-d93b43ba9172,Thrip,intrusion-set,G0076
+intrusion-set--efed95ba-d7e8-47ff-8c53-99c42426ee7c,PROMETHIUM,intrusion-set,G0056
+intrusion-set--0ea72cd5-ca30-46ba-bc04-378f701c658f,GCMAN,intrusion-set,G0036
+intrusion-set--6566aac9-dad8-4332-ae73-20c23bad7f02,Ferocious Kitten,intrusion-set,G0137
+intrusion-set--fe98767f-9df8-42b9-83c9-004b1dec8647,PittyTiger,intrusion-set,G0011
+intrusion-set--090242d7-73fc-4738-af68-20162f7a5aae,APT17,intrusion-set,G0025
+intrusion-set--be8847e0-9512-45db-895e-f871ab6d3820,Water Galura,intrusion-set,G1050
+intrusion-set--da49b9f1-ca99-443f-9728-0a074db66850,BlackOasis,intrusion-set,G0063
+intrusion-set--e5603ea8-4c36-40e7-b7af-a077d24fedc1,IndigoZebra,intrusion-set,G0136
+intrusion-set--76565741-3452-4069-ab08-80c0ea95bbeb,SilverTerrier,intrusion-set,G0083
+intrusion-set--277d2f87-2ae5-4730-a3aa-50c1fdff9656,Strider,intrusion-set,G0041
+intrusion-set--14225573-63b5-4e50-ba9a-5fdcaf6a7b4c,AppleJeus,intrusion-set,G1049
+intrusion-set--c5574ca0-d5a4-490a-b207-e4658e5fd1d7,Scarlet Mimic,intrusion-set,G0029
+intrusion-set--a5cfbc79-316c-42f2-915d-6e8fef4085f8,TA578,intrusion-set,G1038
+intrusion-set--d6e88e18-81e8-4709-82d8-973095da1e70,APT16,intrusion-set,G0023
+intrusion-set--2e5d3a83-fe00-41a5-9b60-237efc84832f,Moafee,intrusion-set,G0002
+intrusion-set--025bdaa9-897d-4bad-afa6-013ba5734653,NEODYMIUM,intrusion-set,G0055
+intrusion-set--f3bdec95-3d62-42d9-a840-29630f6cdc1a,DragonOK,intrusion-set,G0017
+intrusion-set--8332952e-b86b-486b-acc3-1c2a85d39394,APT-C-23,intrusion-set,G1028
